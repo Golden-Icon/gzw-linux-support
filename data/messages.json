@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-11-27T13:33:50.633Z",
-  "messageCount": 980,
+  "scrapedAt": "2026-11-28T18:35:48.965Z",
+  "messageCount": 983,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -472,7 +472,7 @@
     {
       "id": "1562984149311164568",
       "ts": "2026-10-23T00:21:00.037Z",
-      "author": "Majestic Monstrosity",
+      "author": "HorrificBeauty",
       "authorKey": "d88da43413c15144",
       "kind": "human",
       "isStarter": false,
@@ -1097,8 +1097,8 @@
     {
       "id": "1563085167889875029",
       "ts": "2026-10-23T07:02:24.743Z",
-      "author": "blufor",
-      "authorKey": "c552a9d19454cd33",
+      "author": "[MFG] bluMEAT",
+      "authorKey": "f3e12438209c082f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -1143,8 +1143,8 @@
     {
       "id": "1563090061988204555",
       "ts": "2026-10-23T07:21:51.587Z",
-      "author": "blufor",
-      "authorKey": "c552a9d19454cd33",
+      "author": "[MFG] bluMEAT",
+      "authorKey": "6cab392a25627c3d",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -3735,7 +3735,7 @@
         }
       ],
       "links": [],
-      "replyTo": null,
+      "replyTo": "1563204557368987788",
       "attachments": [],
       "embeds": [],
       "mentions": [],
@@ -19539,11 +19539,11 @@
       "kind": "human",
       "isStarter": false,
       "isOp": false,
-      "content": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠Reading anything ( sticky's, le…",
+      "content": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠unknown",
       "segments": [
         {
           "type": "text",
-          "text": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠Reading anything ( sticky's, le…"
+          "text": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠unknown"
         }
       ],
       "links": [],
@@ -22847,6 +22847,79 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1575675669445087273"
+    },
+    {
+      "id": "1575913725909663765",
+      "ts": "2026-11-27T16:38:31.318Z",
+      "author": "elf3874",
+      "authorKey": "afc25e074967050c",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "has the open mic issue been fixed?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "has the open mic issue been fixed?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1575913725909663765"
+    },
+    {
+      "id": "1576135030302974044",
+      "ts": "2026-11-28T07:17:54.397Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Anyone had crashes lately when using scopes and binolculars? \n\n\nOS: CachyOS x86_64\nKernel: Linux 7.3.6-2-cachyos\nShell: fish 4.9.3\nDisplay (VG27AQL5A): 2560x1440 in 27\", 144 Hz [External]\nDisplay (GSM5CDB): 2560x1440 in 27\", 144 Hz [External] *\nDesktop Environment: KDE Plasma 6.8.3\nCPU: AMD Ryzen 7 9800X3D (16) @ 5.27 GHz\nGPU 1: AMD Radeon RX 9070 XT [Discrete]\nGPU 2: AMD Radeon 610M [Integrated]\nMemory: 14.57 GiB / 30.50 GiB (48%)\nSwap: 4.86 GiB / 30.50 GiB (16%)",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Anyone had crashes lately when using scopes and binolculars?"
+        },
+        {
+          "type": "code",
+          "text": "OS: CachyOS x86_64\nKernel: Linux 7.3.6-2-cachyos\nShell: fish 4.9.3\nDisplay (VG27AQL5A): 2560x1440 in 27\", 144 Hz [External]\nDisplay (GSM5CDB): 2560x1440 in 27\", 144 Hz [External] *\nDesktop Environment: KDE Plasma 6.8.3\nCPU: AMD Ryzen 7 9800X3D (16) @ 5.27 GHz\nGPU 1: AMD Radeon RX 9070 XT [Discrete]\nGPU 2: AMD Radeon 610M [Integrated]\nMemory: 14.57 GiB / 30.50 GiB (48%)\nSwap: 4.86 GiB / 30.50 GiB (16%)"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576135030302974044"
+    },
+    {
+      "id": "1576139589113090171",
+      "ts": "2026-11-28T07:36:01.302Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Not yet, but (once i get past the initial game launch/boot), it's always been a very very stable experience for me.\n\nOn mint for 0.4 and now Fedora KDE though, so I've been prioritising stability over bleeding edge/performance with my distros.\n\n(Not a dig at cachy, just putting out potentially relevant info) (edited)\nSaturday, November 28, 2026 at 2:37 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Not yet, but (once i get past the initial game launch/boot), it's always been a very very stable experience for me.\n\nOn mint for 0.4 and now Fedora KDE though, so I've been prioritising stability over bleeding edge/performance with my distros.\n\n(Not a dig at cachy, just putting out potentially relevant info) (edited)Saturday, November 28, 2026 at 2:37 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1576135030302974044",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576139589113090171"
     }
   ]
 }
