@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-11-28T18:35:48.965Z",
-  "messageCount": 983,
+  "scrapedAt": "2026-12-02T16:13:25.268Z",
+  "messageCount": 993,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -472,7 +472,7 @@
     {
       "id": "1562984149311164568",
       "ts": "2026-10-23T00:21:00.037Z",
-      "author": "HorrificBeauty",
+      "author": "Majestic Monstrosity",
       "authorKey": "d88da43413c15144",
       "kind": "human",
       "isStarter": false,
@@ -19539,11 +19539,11 @@
       "kind": "human",
       "isStarter": false,
       "isOp": false,
-      "content": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠unknown",
+      "content": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠Reading anything ( sticky's, le…",
       "segments": [
         {
           "type": "text",
-          "text": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠unknown"
+          "text": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠Reading anything ( sticky's, le…"
         }
       ],
       "links": [],
@@ -22920,6 +22920,244 @@
       "mentions": [],
       "edited": true,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576139589113090171"
+    },
+    {
+      "id": "1576315876368457951",
+      "ts": "2026-11-28T19:16:31.459Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "@SentientPastrami   Hey boss. \n\n\nSentientPastrami [//WD], \nOP\n — Yesterday at 4:11 PM\nI’ve been getting frequent Gray Zone Warfare crashes on Linux through Proton, and I’ve noticed a possible pattern: the last few crashes happened while or after I used a sniper scope or binoculars.\n\nThe latest crash happened while using a sniper scope, about 23 minutes into the session. The Unreal crash report showed:\n\nEXCEPTION_ACCESS_VIOLATION reading address 0xffffffffffffffff\nCrash in runnable thread RHIThread\n\nRendering breadcrumbs:\nGenerateBlurredMips > ScopeMips > Postprocess > CustomRenderPasses\n\nThe earlier crashes showed the same access violation but different call stacks. I don’t know whether the optics are the cause, but I’m curious if anyone else has noticed a similar pattern.\n\nMy setup:\n\nCachyOS, KDE Plasma Wayland\nRyzen 7 9800X3D and RX 9070 XT\nMesa/RADV 26.3.1-5\nProton CachyOS SLR\nGZW build 0.5.1.1\n\nI remember having better stability on Mesa 26.2.6, although I did have crashes on that version too. Has anyone else on Linux had crashes around binoculars or magnified scopes? If so, what GPU, Mesa and Proton versions are you using?\n\n\n\nI'd bet top dollar this is an issue with your current graphics driver boss.    It's definitely a rendering issue when applying the blurred effect around the scope.\n\nYou can reset your shaders (bottom of graphics settings) if you want to try that route first. (edited)\nSunday, November 29, 2026 at 3:55 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "@SentientPastrami   Hey boss."
+        },
+        {
+          "type": "code",
+          "text": "SentientPastrami [//WD], \nOP\n — Yesterday at 4:11 PM\nI’ve been getting frequent Gray Zone Warfare crashes on Linux through Proton, and I’ve noticed a possible pattern: the last few crashes happened while or after I used a sniper scope or binoculars.\n\nThe latest crash happened while using a sniper scope, about 23 minutes into the session. The Unreal crash report showed:\n\nEXCEPTION_ACCESS_VIOLATION reading address 0xffffffffffffffff\nCrash in runnable thread RHIThread\n\nRendering breadcrumbs:\nGenerateBlurredMips > ScopeMips > Postprocess > CustomRenderPasses\n\nThe earlier crashes showed the same access violation but different call stacks. I don’t know whether the optics are the cause, but I’m curious if anyone else has noticed a similar pattern.\n\nMy setup:\n\nCachyOS, KDE Plasma Wayland\nRyzen 7 9800X3D and RX 9070 XT\nMesa/RADV 26.3.1-5\nProton CachyOS SLR\nGZW build 0.5.1.1\n\nI remember having better stability on Mesa 26.2.6, although I did have crashes on that version too. Has anyone else on Linux had crashes around binoculars or magnified scopes? If so, what GPU, Mesa and Proton versions are you using?"
+        },
+        {
+          "type": "text",
+          "text": "I'd bet top dollar this is an issue with your current graphics driver boss.    It's definitely a rendering issue when applying the blurred effect around the scope.\n\nYou can reset your shaders (bottom of graphics settings) if you want to try that route first. (edited)Sunday, November 29, 2026 at 3:55 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576315876368457951"
+    },
+    {
+      "id": "1576343392428888065",
+      "ts": "2026-11-28T21:05:51.799Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Thanks, yes I've had a hunch about it. Since new mesa drivers dropped recently, I'll test the cache approach first otherwise just revert. Thank you so much for input. I'm taking it you are hired by MFG since this was sent to their official support. Also thanks for the VOIP solution. (edited)\nSaturday, November 28, 2026 at 4:06 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Thanks, yes I've had a hunch about it. Since new mesa drivers dropped recently, I'll test the cache approach first otherwise just revert. Thank you so much for input. I'm taking it you are hired by MFG since this was sent to their official support. Also thanks for the VOIP solution. (edited)Saturday, November 28, 2026 at 4:06 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1576315876368457951",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576343392428888065"
+    },
+    {
+      "id": "1576388178401693749",
+      "ts": "2026-11-29T00:03:49.607Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I redid cache, and it crashed immediately but after that i looked like shaders reloaded, game looked stunning and I did not have a single crash after that. I'll let you know if problems persist. Thanks.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I redid cache, and it crashed immediately but after that i looked like shaders reloaded, game looked stunning and I did not have a single crash after that. I'll let you know if problems persist. Thanks."
+        }
+      ],
+      "links": [],
+      "replyTo": "1576315876368457951",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576388178401693749"
+    },
+    {
+      "id": "1576444850155290637",
+      "ts": "2026-11-29T03:49:01.206Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "did anyone else lost performance on the same graphic settings all of a sudden?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "did anyone else lost performance on the same graphic settings all of a sudden?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576444850155290637"
+    },
+    {
+      "id": "1576445079814668339",
+      "ts": "2026-11-29T03:49:55.961Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "i used to play at 60-55fps on medium-high with 80% resolution",
+      "segments": [
+        {
+          "type": "text",
+          "text": "i used to play at 60-55fps on medium-high with 80% resolution"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576445079814668339"
+    },
+    {
+      "id": "1576445219044335707",
+      "ts": "2026-11-29T03:50:29.156Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "now i have 45-50 fps on same settings with 75% resolution",
+      "segments": [
+        {
+          "type": "text",
+          "text": "now i have 45-50 fps on same settings with 75% resolution"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576445219044335707"
+    },
+    {
+      "id": "1576445878498230345",
+      "ts": "2026-11-29T03:53:06.382Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "it hapenned after 0.5.0, i though it was an issue that would be patched on 0.5.1 but it is still here",
+      "segments": [
+        {
+          "type": "text",
+          "text": "it hapenned after 0.5.0, i though it was an issue that would be patched on 0.5.1 but it is still here"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576445878498230345"
+    },
+    {
+      "id": "1576448239844982925",
+      "ts": "2026-11-29T04:02:29.371Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "fyi my setup is:\n\nR5 5500\nRX 6750XT 12GB \n32GB 3200MHz DDR4\nArch + Hyprland everything up to date\nall on 1440p resolution\nalready tried clearing shader cache (edited)\nSaturday, November 28, 2026 at 11:06 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "fyi my setup is:\n\nR5 5500\nRX 6750XT 12GB \n32GB 3200MHz DDR4\nArch + Hyprland everything up to date\nall on 1440p resolution\nalready tried clearing shader cache (edited)Saturday, November 28, 2026 at 11:06 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1576445878498230345",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576448239844982925"
+    },
+    {
+      "id": "1576651368259653725",
+      "ts": "2026-11-29T17:29:38.959Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "No sir, these are community led support channels.  I'm just another gamer like you.   Glad to hear you're sorted out though.  o7 \n\nThis is a thread in the same community support channel you posted in, I just copied/pasted your thread so it might be helpful to others in the future.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "No sir, these are community led support channels.  I'm just another gamer like you.   Glad to hear you're sorted out though.  o7 \n\nThis is a thread in the same community support channel you posted in, I just copied/pasted your thread so it might be helpful to others in the future."
+        }
+      ],
+      "links": [],
+      "replyTo": "1576343392428888065",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576651368259653725"
+    },
+    {
+      "id": "1576877685630705697",
+      "ts": "2026-11-30T08:28:57.225Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'd love to help out with increasing Linux viability for this game, let me know if this community needs help in any way, shape or form.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'd love to help out with increasing Linux viability for this game, let me know if this community needs help in any way, shape or form."
+        }
+      ],
+      "links": [],
+      "replyTo": "1576651368259653725",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576877685630705697"
     }
   ]
 }
