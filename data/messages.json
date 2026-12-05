@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-02T16:13:25.268Z",
-  "messageCount": 993,
+  "scrapedAt": "2026-12-05T10:15:41.001Z",
+  "messageCount": 1033,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -23158,6 +23158,928 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1576877685630705697"
+    },
+    {
+      "id": "1578031272956006511",
+      "ts": "2026-12-03T12:52:53.876Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "What kind of help can you offer?\n\nAre you offering technical support, or are you some kind of code contributor?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "What kind of help can you offer?\n\nAre you offering technical support, or are you some kind of code contributor?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1576877685630705697",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578031272956006511"
+    },
+    {
+      "id": "1578055709860298753",
+      "ts": "2026-12-03T14:30:00.088Z",
+      "author": "nebulouspotato",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Seems 0.5.2 fixed voice chat, no community patch is needed now (it seems)",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Seems 0.5.2 fixed voice chat, no community patch is needed now (it seems)"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578055709860298753"
+    },
+    {
+      "id": "1578066541839261768",
+      "ts": "2026-12-03T15:13:02.633Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Well I had a worse fix for GoldenIcon voip, built via AI, I can do a lot of debugging etc... i work in tech, not a full-time coder.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Well I had a worse fix for GoldenIcon voip, built via AI, I can do a lot of debugging etc... i work in tech, not a full-time coder."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578031272956006511",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578066541839261768"
+    },
+    {
+      "id": "1578071725592150158",
+      "ts": "2026-12-03T15:33:38.536Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "GAME NOT STARTING - XESS DLLS NOT WORKING - PROBLEM IDENTIFIED:\n\nSince 0.5.2 (CL-336990) the game hangs at startup on Linux/Proton: the process runs, but no window appears. 0.5.1 worked on the same system.\n\n\nCause, from the logs:\nGZW.log always stops after \"XeLL status: expectedLibxessPath=.../libxess.dll\". The Proton log shows GZWClientSteam-Win64-Shipping.exe+0x2994A7 calling LoadLibraryW. Wine's loader then crashes inside that call (access violation reading 0x8 in ntdll) while it holds the loader lock. The crash reporter waits on that lock forever, so the game hangs instead of exiting.\n\nWhat I tried:\n\nSeveral Proton versions: Experimental 11.0, proton-cachyos 11.0, GE-Proton11-1 and Proton 10.0. The game hung on all of them, before and after a full reinstall that also removed the prefix and saved data.\n,\n-XeLLDisabled. The game still logged \"XeLLDisabled cmdline=false\".\n,\nRenaming libxess.dll and libxell.dll. The game's file check then failed with \"2 game files are missing\".\n,\n\nWorkaround (confirmed):\nSteam launch options: \n\nWINEDLLOVERRIDES=\"libxess,libxell,libxess_fg,libxess_dx11=d\" %command%\n\nThis stops Wine from loading the DLLs. The files stay on disk, so the file check passes, and the game starts and runs normally.\nSuggested fix: make -XeLLDisabled skip loading the DLLs, or don't load XeSS/XeLL on non-Intel GPUs.\n\nSystem: CachyOS, kernel 7.3.7, KDE Plasma 6.8.3 (Wayland), Ryzen 7 9800X3D, Radeon RX 9070 XT, 32 GB RAM, Mesa/RADV 26.3.1. (edited)\nThursday, December 3, 2026 at 6:11 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "GAME NOT STARTING - XESS DLLS NOT WORKING - PROBLEM IDENTIFIED:\n\nSince 0.5.2 (CL-336990) the game hangs at startup on Linux/Proton: the process runs, but no window appears. 0.5.1 worked on the same system.\n\nCause, from the logs:\nGZW.log always stops after \"XeLL status: expectedLibxessPath=.../libxess.dll\". The Proton log shows GZWClientSteam-Win64-Shipping.exe+0x2994A7 calling LoadLibraryW. Wine's loader then crashes inside that call (access violation reading 0x8 in ntdll) while it holds the loader lock. The crash reporter waits on that lock forever, so the game hangs instead of exiting.\n\nWhat I tried:\nSeveral Proton versions: Experimental 11.0, proton-cachyos 11.0, GE-Proton11-1 and Proton 10.0. The game hung on all of them, before and after a full reinstall that also removed the prefix and saved data.,\n-XeLLDisabled. The game still logged \"XeLLDisabled cmdline=false\".,\nRenaming libxess.dll and libxell.dll. The game's file check then failed with \"2 game files are missing\".,\n\nWorkaround (confirmed):\nSteam launch options: \n\nWINEDLLOVERRIDES=\"libxess,libxell,libxess_fg,libxess_dx11=d\" %command%\n\nThis stops Wine from loading the DLLs. The files stay on disk, so the file check passes, and the game starts and runs normally.\nSuggested fix: make -XeLLDisabled skip loading the DLLs, or don't load XeSS/XeLL on non-Intel GPUs.\n\nSystem: CachyOS, kernel 7.3.7, KDE Plasma 6.8.3 (Wayland), Ryzen 7 9800X3D, Radeon RX 9070 XT, 32 GB RAM, Mesa/RADV 26.3.1. (edited)Thursday, December 3, 2026 at 6:11 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578071725592150158"
+    },
+    {
+      "id": "1578098186617233569",
+      "ts": "2026-12-03T17:18:47.336Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Not working for me.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Not working for me."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578055709860298753",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578098186617233569"
+    },
+    {
+      "id": "1578098807927742475",
+      "ts": "2026-12-03T17:21:15.468Z",
+      "author": "nebulouspotato",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Did you try multiple servers?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Did you try multiple servers?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578098807927742475"
+    },
+    {
+      "id": "1578098852614119469",
+      "ts": "2026-12-03T17:21:26.122Z",
+      "author": "nebulouspotato",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Sometimes ODIN just isn't working at all",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Sometimes ODIN just isn't working at all"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578098852614119469"
+    },
+    {
+      "id": "1578098912739332167",
+      "ts": "2026-12-03T17:21:40.457Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "No i didnt, okay, thanks ill try",
+      "segments": [
+        {
+          "type": "text",
+          "text": "No i didnt, okay, thanks ill try"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578098807927742475",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578098912739332167"
+    },
+    {
+      "id": "1578099962951237725",
+      "ts": "2026-12-03T17:25:50.847Z",
+      "author": "nebulouspotato",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'm on GE-Proton11-16 in case that has anything to do with it\nBut it wasn't working for me prior to todays patch (I was not running the community fix), and it just worked after without any changes on my end\n\nI've had a 100% success rate so far on the servers I've tried",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'm on GE-Proton11-16 in case that has anything to do with it\nBut it wasn't working for me prior to todays patch (I was not running the community fix), and it just worked after without any changes on my end\n\nI've had a 100% success rate so far on the servers I've tried"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578099962951237725"
+    },
+    {
+      "id": "1578110748536610979",
+      "ts": "2026-12-03T18:08:42.331Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "In only have 11-01 so yeah very likley.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In only have 11-01 so yeah very likley."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578099962951237725",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578110748536610979"
+    },
+    {
+      "id": "1578129240166244434",
+      "ts": "2026-12-03T19:22:11.079Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Hah! I forgot that the buttons defaulted. But yeah it worked.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hah! I forgot that the buttons defaulted. But yeah it worked."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578099962951237725",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578129240166244434"
+    },
+    {
+      "id": "1578160463965986957",
+      "ts": "2026-12-03T21:26:15.413Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Hey Blu, I see you and I appreciate you.   @Virtual Yoda   The voip fix is no longer necessary and can be unpinned.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hey Blu, I see you and I appreciate you.   @Virtual Yoda   The voip fix is no longer necessary and can be unpinned."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578160463965986957"
+    },
+    {
+      "id": "1578165971485597797",
+      "ts": "2026-12-03T21:48:08.508Z",
+      "author": "Freyja",
+      "authorKey": "109d336b9e32ba11",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Great they forked up all my keyboard settings with this update",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Great they forked up all my keyboard settings with this update"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578165971485597797"
+    },
+    {
+      "id": "1578167495725031484",
+      "ts": "2026-12-03T21:54:11.915Z",
+      "author": "Freyja",
+      "authorKey": "109d336b9e32ba11",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "this is such an uncomfortable update in terms of keyboard setup and usage, having to redefine every single key and it no longer recognising a keyboard is really not fun (and the disappearance of the quick menus where you long pressed something for tactical items and all :s",
+      "segments": [
+        {
+          "type": "text",
+          "text": ":ThinkDerp:   this is such an uncomfortable update in terms of keyboard setup and usage, having to redefine every single key and it no longer recognising a keyboard is really not fun (and the disappearance of the quick menus where you long pressed something for tactical items and all :s"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578167495725031484"
+    },
+    {
+      "id": "1578169630055342171",
+      "ts": "2026-12-03T22:02:40.779Z",
+      "author": "Freyja",
+      "authorKey": "109d336b9e32ba11",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "(I fixed it all but eh)",
+      "segments": [
+        {
+          "type": "text",
+          "text": "(I fixed it all but eh)"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578169630055342171"
+    },
+    {
+      "id": "1578170584536453333",
+      "ts": "2026-12-03T22:06:28.345Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "⁠👂︱05-gzw-feedback  boss.    But, I agree.  I have a whole diatribe I wrote up on it that I'll add to your post if you make one there.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "⁠👂︱05-gzw-feedback  boss.    But, I agree.  I have a whole diatribe I wrote up on it that I'll add to your post if you make one there."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578170584536453333"
+    },
+    {
+      "id": "1578174194687017063",
+      "ts": "2026-12-03T22:20:49.072Z",
+      "author": "Freyja",
+      "authorKey": "109d336b9e32ba11",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Thanks for the link",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Thanks for the link"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578174194687017063"
+    },
+    {
+      "id": "1578174200282218568",
+      "ts": "2026-12-03T22:20:50.406Z",
+      "author": "Freyja",
+      "authorKey": "109d336b9e32ba11",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I will",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I will"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578174200282218568"
+    },
+    {
+      "id": "1578174223862599721",
+      "ts": "2026-12-03T22:20:56.028Z",
+      "author": "Freyja",
+      "authorKey": "109d336b9e32ba11",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "after this attempt at not dying",
+      "segments": [
+        {
+          "type": "text",
+          "text": "after this attempt at not dying"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578174223862599721"
+    },
+    {
+      "id": "1578233979251855363",
+      "ts": "2026-12-04T02:18:22.823Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Does anyone know where to find the config file for GZW user settings in Linux? I'm new to Linux using CachyOS w/ Plasma desktop and can't for the life of me figure it out. This 0.5.2 patch completely screwed up my screen settings and now I can't even click or ESC-enter the settings in-game. (edited)\nThursday, December 3, 2026 at 9:18 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Does anyone know where to find the config file for GZW user settings in Linux? I'm new to Linux using CachyOS w/ Plasma desktop and can't for the life of me figure it out. This 0.5.2 patch completely screwed up my screen settings and now I can't even click or ESC-enter the settings in-game. (edited)Thursday, December 3, 2026 at 9:18 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578233979251855363"
+    },
+    {
+      "id": "1578299797113143348",
+      "ts": "2026-12-04T06:39:55.024Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Steam makes a prefix inside the libary/on the drive the game is installed in and then inside that you have to follow the windows style folder structure through to appdata...\n\nFor me thats :\n.local/share/Steam/steamapps/compatdata/2479810/pfx/drive_c/users/steamuser/AppData/Local/GZW/Saved/Config/WindowsClient/\n\nRight click the game in steam then browse local files thatll bring you more or less to where it is then go back to the steamapps folder and forwards from there.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Steam makes a prefix inside the libary/on the drive the game is installed in and then inside that you have to follow the windows style folder structure through to appdata...\n\nFor me thats :\n.local/share/Steam/steamapps/compatdata/2479810/pfx/drive_c/users/steamuser/AppData/Local/GZW/Saved/Config/WindowsClient/\n\nRight click the game in steam then browse local files thatll bring you more or less to where it is then go back to the steamapps folder and forwards from there."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578233979251855363",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578299797113143348"
+    },
+    {
+      "id": "1578300159966584913",
+      "ts": "2026-12-04T06:41:21.535Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I had to find this last patch because they disabled my ability to have my quick map on left alt at the same time something else that didn't interefere with it whatsoever was bound to it as it was a conflicting keybind... despite the fact it'd been fine that way for years and was fine once i set it manually in the config",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I had to find this last patch because they disabled my ability to have my quick map on left alt at the same time something else that didn't interefere with it whatsoever was bound to it as it was a conflicting keybind... despite the fact it'd been fine that way for years and was fine once i set it manually in the config"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578300159966584913"
+    },
+    {
+      "id": "1578301162481000469",
+      "ts": "2026-12-04T06:45:20.553Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "You are a scholar and a saint, thank you.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "You are a scholar and a saint, thank you."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578299797113143348",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578301162481000469"
+    },
+    {
+      "id": "1578301305267683500",
+      "ts": "2026-12-04T06:45:54.596Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "o7 sorry for the delay getting to it",
+      "segments": [
+        {
+          "type": "text",
+          "text": "o7 sorry for the delay getting to it  😅"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578301305267683500"
+    },
+    {
+      "id": "1578301368433909823",
+      "ts": "2026-12-04T06:46:09.656Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I did manage to finangle my in-game setting menu to open and change it that way, but if it happens again I will remember this.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I did manage to finangle my in-game setting menu to open and change it that way, but if it happens again I will remember this."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578301368433909823"
+    },
+    {
+      "id": "1578301451908681880",
+      "ts": "2026-12-04T06:46:29.558Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Its handy for other things/games incase you need to",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Its handy for other things/games incase you need to"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578301451908681880"
+    },
+    {
+      "id": "1578301681534246974",
+      "ts": "2026-12-04T06:47:24.305Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "incase you need it for anything else to find a games appid you can go to the SteamDB for it or Steam Store page and its part of the URL https://store.steampowered.com/app/2479810/Gray_Zone_Warfare/",
+      "segments": [
+        {
+          "type": "text",
+          "text": "incase you need it for anything else to find a games appid you can go to the SteamDB for it or Steam Store page and its part of the URL https://store.steampowered.com/app/2479810/Gray_Zone_Warfare/"
+        }
+      ],
+      "links": [
+        "https://store.steampowered.com/app/2479810/Gray_Zone_Warfare/"
+      ],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578301681534246974"
+    },
+    {
+      "id": "1578302081335435387",
+      "ts": "2026-12-04T06:48:59.625Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "That I knew, but I kept on getting lost in the 15+ file folder stacks trying to search for the correct channel to the user config. (edited)\nFriday, December 4, 2026 at 1:49 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "That I knew, but I kept on getting lost in the 15+ file folder stacks trying to search for the correct channel to the user config. (edited)Friday, December 4, 2026 at 1:49 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578302081335435387"
+    },
+    {
+      "id": "1578302175350620292",
+      "ts": "2026-12-04T06:49:22.040Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "hah yeah thats very fair",
+      "segments": [
+        {
+          "type": "text",
+          "text": "hah yeah thats very fair"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578302175350620292"
+    },
+    {
+      "id": "1578359985455366186",
+      "ts": "2026-12-04T10:39:05.043Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Yeah, I went and forced a bunch of keybinds in the config myself.   the forced requirement for H = stop bleeding, and the other that existed was a pretty terrible decision..  I've basically restored the original quick menu functionality via editing he config, with exception of not being able to scroll, but having to press a #..  and just accepting that if I have medical up and ready to start the next phase of healing,  that I can no longer change weapons should someone run up on me.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Yeah, I went and forced a bunch of keybinds in the config myself.   the forced requirement for H = stop bleeding, and the other that existed was a pretty terrible decision..  I've basically restored the original quick menu functionality via editing he config, with exception of not being able to scroll, but having to press a #..  and just accepting that if I have medical up and ready to start the next phase of healing,  that I can no longer change weapons should someone run up on me.    🙄"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578300159966584913",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578359985455366186"
+    },
+    {
+      "id": "1578369130137124951",
+      "ts": "2026-12-04T11:15:25.305Z",
+      "author": "Granar",
+      "authorKey": "07beb6a6e87c01bd",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I think the ideal QAM will be a blend of the old and the new. I really like being able to assign keybinds for everything, but we should be able to unbind the defaults. I like having the separate categories for each thing but they should be navigable with the scroll wheel like the old menu.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I think the ideal QAM will be a blend of the old and the new. I really like being able to assign keybinds for everything, but we should be able to unbind the defaults. I like having the separate categories for each thing but they should be navigable with the scroll wheel like the old menu."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578369130137124951"
+    },
+    {
+      "id": "1578418646798041140",
+      "ts": "2026-12-04T14:32:10.997Z",
+      "author": "KT",
+      "authorKey": "5f146c29b11b84b2",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I played a little bit last night. I didnt play long but after 30 minutes if i ads with an elcan, my screen would go black for a few seconds.\nHas anyone had that before? I moved to proton 11-16. Should probably go back to 11-11 and try again",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I played a little bit last night. I didnt play long but after 30 minutes if i ads with an elcan, my screen would go black for a few seconds.\nHas anyone had that before? I moved to proton 11-16. Should probably go back to 11-11 and try again"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578418646798041140"
+    },
+    {
+      "id": "1578419466025439416",
+      "ts": "2026-12-04T14:35:26.316Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "agreed.. the new design is good for grenades, tac attachments, ^and emotes^.. but it's a pretty poor decision for medical/food.     Also,  Why does medical close out (where you will probably need to use multiple items) but the tactical does not (when you likely WON\"T need to do multiple items)?\n\nOne of those. .make it make sense moments. (edited)\nFriday, December 4, 2026 at 9:39 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "agreed.. the new design is good for grenades, tac attachments, ^and emotes^.. but it's a pretty poor decision for medical/food.     Also,  Why does medical close out (where you will probably need to use multiple items) but the tactical does not (when you likely WON\"T need to do multiple items)?\n\nOne of those. .make it make sense moments. (edited)Friday, December 4, 2026 at 9:39 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578369130137124951",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578419466025439416"
+    },
+    {
+      "id": "1578419775825121482",
+      "ts": "2026-12-04T14:36:40.178Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I have a light bleed.. I have bandages..   but no.. let's use the expensive hemostat  instead of the bandage..   You get NO control over your medical usage.   If you want to be smart about your supplies, you are now opening your inventory, digging through a bag/case, and using individual items.    To call this a faster system is just silly.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I have a light bleed.. I have bandages..   but no.. let's use the expensive hemostat  instead of the bandage..   You get NO control over your medical usage.   If you want to be smart about your supplies, you are now opening your inventory, digging through a bag/case, and using individual items.    To call this a faster system is just silly."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578419775825121482"
+    },
+    {
+      "id": "1578421542419693672",
+      "ts": "2026-12-04T14:43:41.367Z",
+      "author": "Red White Yellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Im still on GE 11.12 and havnt had that issue with the Elcan (edited)\nFriday, December 4, 2026 at 9:44 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Im still on GE 11.12 and havnt had that issue with the Elcan (edited)Friday, December 4, 2026 at 9:44 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578418646798041140",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578421542419693672"
+    },
+    {
+      "id": "1578422276825555096",
+      "ts": "2026-12-04T14:46:36.463Z",
+      "author": "Granar",
+      "authorKey": "07beb6a6e87c01bd",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "In some cases it is, many times I would just press 4 -> 2 or just a direct keybind to use an item but yea, needs refinement for sure. As said, I think a middle ground between the two would be ideal. Or even, just a configurable hotbar like EFT would work also..",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In some cases it is, many times I would just press 4 -> 2 or just a direct keybind to use an item but yea, needs refinement for sure. As said, I think a middle ground between the two would be ideal. Or even, just a configurable hotbar like EFT would work also.."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578419775825121482",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578422276825555096"
+    },
+    {
+      "id": "1578423013966086285",
+      "ts": "2026-12-04T14:49:32.211Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "To further iterate my point.. the way medical is setup..\n\nimagine the tactical only had light & laser options.   And which laser/light you got was up to the system, you couldn't pick and choose.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "To further iterate my point.. the way medical is setup..\n\nimagine the tactical only had light & laser options.   And which laser/light you got was up to the system, you couldn't pick and choose."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578423013966086285"
+    },
+    {
+      "id": "1578513142844100671",
+      "ts": "2026-12-04T20:47:40.610Z",
+      "author": "Renzo",
+      "authorKey": "d4ce2d38444b07ac",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Hey everyone, I just installed GZW on my Linux, but not a single launch param seems to work for me from protondb  \n\nIt just says \"launching\" and then \"playing\" but I don't see anything. Anyone got any clue / guide for me?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hey everyone, I just installed GZW on my Linux, but not a single launch param seems to work for me from protondb  🙁  \n\nIt just says \"launching\" and then \"playing\" but I don't see anything. Anyone got any clue / guide for me?  🙈"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578513142844100671"
+    },
+    {
+      "id": "1578516741791940619",
+      "ts": "2026-12-04T21:01:58.666Z",
+      "author": "KT",
+      "authorKey": "5f146c29b11b84b2",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "went back to 11.11 no black screen issue. just a small freeze every once in a while with scoping in",
+      "segments": [
+        {
+          "type": "text",
+          "text": "went back to 11.11 no black screen issue. just a small freeze every once in a while with scoping in"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578421542419693672",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578516741791940619"
+    },
+    {
+      "id": "1578559066886770689",
+      "ts": "2026-12-04T23:50:09.755Z",
+      "author": "NotADuck",
+      "authorKey": "96d017e4ee368053",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Any suggestions no startup paramaters? CachyOS running Nvidia GPU and Ryzen CPU",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Any suggestions no startup paramaters? CachyOS running Nvidia GPU and Ryzen CPU"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578559066886770689"
     }
   ]
 }
