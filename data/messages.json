@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-05T10:15:41.001Z",
-  "messageCount": 1033,
+  "scrapedAt": "2026-12-07T10:34:36.872Z",
+  "messageCount": 1061,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -472,7 +472,7 @@
     {
       "id": "1562984149311164568",
       "ts": "2026-10-23T00:21:00.037Z",
-      "author": "Majestic Monstrosity",
+      "author": "HorrificBeauty",
       "authorKey": "d88da43413c15144",
       "kind": "human",
       "isStarter": false,
@@ -24080,6 +24080,659 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578559066886770689"
+    },
+    {
+      "id": "1578797904498524251",
+      "ts": "2026-12-05T15:39:13.079Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I have a 7950X3D with a 5070 Ti. You don’t need any startup parameters. Using the latest Proton from CachyOS. All fine",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I have a 7950X3D with a 5070 Ti. You don’t need any startup parameters. Using the latest Proton from CachyOS. All fine"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578559066886770689",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578797904498524251"
+    },
+    {
+      "id": "1578800257611862037",
+      "ts": "2026-12-05T15:48:34.105Z",
+      "author": "NotADuck",
+      "authorKey": "96d017e4ee368053",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Hmm, will have a play, had some awful performance issues on my 3080, 5800x.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hmm, will have a play, had some awful performance issues on my 3080, 5800x."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578797904498524251",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578800257611862037"
+    },
+    {
+      "id": "1578893713596481567",
+      "ts": "2026-12-05T21:59:55.748Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Using CachyOS here as well w/ a 9th gen I9 & 3070. The only issues I have is sometimes the window will stick between my screens during startup but it bounces to the correct one now that I've locked the config setting file.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Using CachyOS here as well w/ a 9th gen I9 & 3070. The only issues I have is sometimes the window will stick between my screens during startup but it bounces to the correct one now that I've locked the config setting file."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578893713596481567"
+    },
+    {
+      "id": "1578943875291029686",
+      "ts": "2026-12-06T01:19:15.228Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Try this: WINEDLLOVERRIDES=\"libxess,libxell,libxess_fg,libxess_dx11=d\" %command%  <- i wrote a long post about it here, that you can read if you scroll up a bit.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Try this: WINEDLLOVERRIDES=\"libxess,libxell,libxess_fg,libxess_dx11=d\" %command%  <- i wrote a long post about it here, that you can read if you scroll up a bit."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578513142844100671",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578943875291029686"
+    },
+    {
+      "id": "1578944098885177565",
+      "ts": "2026-12-06T01:20:08.537Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "locked config setting file explain?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "locked config setting file explain?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578893713596481567",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578944098885177565"
+    },
+    {
+      "id": "1578944230523404420",
+      "ts": "2026-12-06T01:20:39.922Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "try resetting cache (edited)\nSaturday, December 5, 2026 at 8:26 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "try resetting cache (edited)Saturday, December 5, 2026 at 8:26 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578800257611862037",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578944230523404420"
+    },
+    {
+      "id": "1578946655720439879",
+      "ts": "2026-12-06T01:30:18.134Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "You can lock it from being edited by anything other than your user profile in Kate via the permissions, but it won't remember any setting changes if you do that.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "You can lock it from being edited by anything other than your user profile in Kate via the permissions, but it won't remember any setting changes if you do that."
+        }
+      ],
+      "links": [],
+      "replyTo": "1578944098885177565",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578946655720439879"
+    },
+    {
+      "id": "1578963313935519855",
+      "ts": "2026-12-06T02:36:29.762Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Yeah but does it make the game more stable?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Yeah but does it make the game more stable?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578946655720439879",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578963313935519855"
+    },
+    {
+      "id": "1578970867751460867",
+      "ts": "2026-12-06T03:06:30.732Z",
+      "author": "White Timberwolf",
+      "authorKey": "160bcf4f458b1126",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Haven't seen a difference in stability once I got it usable to begin with.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Haven't seen a difference in stability once I got it usable to begin with."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1578970867751460867"
+    },
+    {
+      "id": "1579140780529033217",
+      "ts": "2026-12-06T14:21:41.095Z",
+      "author": "NotADuck",
+      "authorKey": "96d017e4ee368053",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Wanna just say a big thanks for that. Was running it previously with launch paramters due to some issues, turns out they made the game run worse",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Wanna just say a big thanks for that. Was running it previously with launch paramters due to some issues, turns out they made the game run worse"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578797904498524251",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579140780529033217"
+    },
+    {
+      "id": "1579226233441353739",
+      "ts": "2026-12-06T20:01:14.657Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "anyone here having crashes",
+      "segments": [
+        {
+          "type": "text",
+          "text": "anyone here having crashes"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579226233441353739"
+    },
+    {
+      "id": "1579226406947258544",
+      "ts": "2026-12-06T20:01:56.024Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "snd performance issues like fps jumping around and glitchy",
+      "segments": [
+        {
+          "type": "text",
+          "text": "snd performance issues like fps jumping around and glitchy"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579226406947258544"
+    },
+    {
+      "id": "1579227868095848531",
+      "ts": "2026-12-06T20:07:44.389Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "GPU memory leak,",
+      "segments": [
+        {
+          "type": "text",
+          "text": "GPU memory leak,"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579227868095848531"
+    },
+    {
+      "id": "1579227892209156117",
+      "ts": "2026-12-06T20:07:50.138Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "error",
+      "segments": [
+        {
+          "type": "text",
+          "text": "error"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579227892209156117"
+    },
+    {
+      "id": "1579231858980294858",
+      "ts": "2026-12-06T20:23:35.890Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Share the logs from the crash.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Share the logs from the crash."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579231858980294858"
+    },
+    {
+      "id": "1579232016396984432",
+      "ts": "2026-12-06T20:24:13.421Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Add this to your launch parameters. \n\nPROTON_LOG=1 %command%",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Add this to your launch parameters."
+        },
+        {
+          "type": "code",
+          "text": "PROTON_LOG=1 %command%"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579232016396984432"
+    },
+    {
+      "id": "1579232956923388011",
+      "ts": "2026-12-06T20:27:57.660Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "what proton works best with cachy os",
+      "segments": [
+        {
+          "type": "text",
+          "text": "what proton works best with cachy os"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579232956923388011"
+    },
+    {
+      "id": "1579233426924507328",
+      "ts": "2026-12-06T20:29:49.717Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I am currently on Proton-stable.    I forgot to change it back to my normal proton when I was going some testing.\n\nThis is what I am normally running.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I am currently on Proton-stable.    I forgot to change it back to my normal proton when I was going some testing.\n\nThis is what I am normally running."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [
+        {
+          "name": "image.png",
+          "type": "image"
+        }
+      ],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579233426924507328"
+    },
+    {
+      "id": "1579234341689753741",
+      "ts": "2026-12-06T20:33:27.814Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Is stable best",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Is stable best"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579234341689753741"
+    },
+    {
+      "id": "1579237253031399590",
+      "ts": "2026-12-06T20:45:01.932Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "@./GoldenIcon.sh have you had any memory crashes",
+      "segments": [
+        {
+          "type": "text",
+          "text": "@./GoldenIcon.sh have you had any memory crashes"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579237253031399590"
+    },
+    {
+      "id": "1579237462641745931",
+      "ts": "2026-12-06T20:45:51.907Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "no.  if you want help, give us the logs.   it's all guessing and speculation until you give us something to work with.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "no.  if you want help, give us the logs.   it's all guessing and speculation until you give us something to work with."
+        }
+      ],
+      "links": [],
+      "replyTo": "1579237253031399590",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579237462641745931"
+    },
+    {
+      "id": "1579237525179072659",
+      "ts": "2026-12-06T20:46:06.817Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Ok",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Ok"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579237525179072659"
+    },
+    {
+      "id": "1579243923191111691",
+      "ts": "2026-12-06T21:11:32.222Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "@./GoldenIcon.sh when put this in how do i show the log",
+      "segments": [
+        {
+          "type": "text",
+          "text": "@./GoldenIcon.sh when put this in how do i show the log"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579243923191111691"
+    },
+    {
+      "id": "1579246091465916538",
+      "ts": "2026-12-06T21:20:09.179Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "How do I send a log when it crashes",
+      "segments": [
+        {
+          "type": "text",
+          "text": "How do I send a log when it crashes"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579246091465916538"
+    },
+    {
+      "id": "1579256124408995956",
+      "ts": "2026-12-06T22:00:01.219Z",
+      "author": "Freya",
+      "authorKey": "4c06142d6305101c",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I jusat got a new pc, challenger 9070, core ultra 7 270k plus, 32 gb ddr5, running on Arch. I get about 75 fps on high settings, but after a little bit, I get a bug where my frames are still high, but I get stuttering. currently using proton 11.0-3, anyone know a solution? (edited)\nSunday, December 6, 2026 at 7:42 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I jusat got a new pc, challenger 9070, core ultra 7 270k plus, 32 gb ddr5, running on Arch. I get about 75 fps on high settings, but after a little bit, I get a bug where my frames are still high, but I get stuttering. currently using proton 11.0-3, anyone know a solution? (edited)Sunday, December 6, 2026 at 7:42 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579256124408995956"
+    },
+    {
+      "id": "1579295218941825086",
+      "ts": "2026-12-07T00:35:22.082Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "zip it up and drop it here.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "zip it up and drop it here."
+        }
+      ],
+      "links": [],
+      "replyTo": "1579246091465916538",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579295218941825086"
+    },
+    {
+      "id": "1579295399464796344",
+      "ts": "2026-12-07T00:36:05.122Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "dlss is on?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "dlss is on?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579256124408995956",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579295399464796344"
+    },
+    {
+      "id": "1579296947427344415",
+      "ts": "2026-12-07T00:42:14.185Z",
+      "author": "Freya",
+      "authorKey": "4c06142d6305101c",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "no, FidelityFX as it is an amd gpu",
+      "segments": [
+        {
+          "type": "text",
+          "text": "no, FidelityFX as it is an amd gpu"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579295399464796344",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579296947427344415"
     }
   ]
 }
