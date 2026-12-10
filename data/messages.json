@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-07T10:34:36.872Z",
-  "messageCount": 1061,
+  "scrapedAt": "2026-12-10T14:01:57.360Z",
+  "messageCount": 1080,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -24733,6 +24733,456 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579296947427344415"
+    },
+    {
+      "id": "1579448072700698684",
+      "ts": "2026-12-07T10:42:45.258Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I can only guess with AMD, as I don't , and have never owned an AMD GPU.   With that^ said, I was going to suggest toggling dlss/FG  off and then back on, and see if that stops the framing issue..  you might consider trying it yourself with your 9070.\n\nI made this scraped, highly searchable version of this support chat that you can use to look for anyone else who might have had the same issue.   There is also the option of hoping someone with more experience jumps in.\n\nI know there has been a lot of talk about driver versions, and clearing the mesa caches..  but since it's a brand new machine, I feel like having cache issues is probably not the case, but who's to say when issues should/will arise. \n\nhttps://golden-icon.github.io/gzw-linux-support/ (edited)\nMonday, December 7, 2026 at 5:43 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I can only guess with AMD, as I don't , and have never owned an AMD GPU.   With that^ said, I was going to suggest toggling dlss/FG  off and then back on, and see if that stops the framing issue..  you might consider trying it yourself with your 9070.\n\nI made this scraped, highly searchable version of this support chat that you can use to look for anyone else who might have had the same issue.   There is also the option of hoping someone with more experience jumps in.\n\nI know there has been a lot of talk about driver versions, and clearing the mesa caches..  but since it's a brand new machine, I feel like having cache issues is probably not the case, but who's to say when issues should/will arise. \n\nhttps://golden-icon.github.io/gzw-linux-support/ (edited)Monday, December 7, 2026 at 5:43 AM"
+        }
+      ],
+      "links": [
+        "https://golden-icon.github.io/gzw-linux-support/"
+      ],
+      "replyTo": "1579296947427344415",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "GZW Linux Support Search",
+          "description": "Search every message in the Gray Zone Warfare Community - Linux Support thread.",
+          "url": "https://golden-icon.github.io/gzw-linux-support/"
+        }
+      ],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579448072700698684"
+    },
+    {
+      "id": "1579483696338051265",
+      "ts": "2026-12-07T13:04:18.595Z",
+      "author": "DELTA",
+      "authorKey": "3f681bf6c70ef7af",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "If you are using FidelityFX Frame Generation = On this is broken for Linux to time cause of the the way the scheduling is handled. Please turn it Off and test again.\nFidelityFX Super Resolution and FidelityFX Frame Generation are different toggles. Super Resolution should be on and Frame Generation needs to stay off.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "If you are using FidelityFX Frame Generation = On this is broken for Linux to time cause of the the way the scheduling is handled. Please turn it Off and test again.\nFidelityFX Super Resolution and FidelityFX Frame Generation are different toggles. Super Resolution should be on and Frame Generation needs to stay off."
+        }
+      ],
+      "links": [],
+      "replyTo": "1579256124408995956",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579483696338051265"
+    },
+    {
+      "id": "1579501337375146007",
+      "ts": "2026-12-07T14:14:24.546Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "@Indy409 𒅌   It counts as a \"memory crash\" because each one is an access violation: the game tries to read memory at address 0xffffffffffffffff, which is invalid. That almost always means a bad pointer in the game or the graphics layer, not faulty RAM. The crash happens in the RHIThread, the game's render thread.\n\nIs this what is happening to you? I have a RX9070  and 9800, and it is crashing alot.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "@Indy409 𒅌   It counts as a \"memory crash\" because each one is an access violation: the game tries to read memory at address 0xffffffffffffffff, which is invalid. That almost always means a bad pointer in the game or the graphics layer, not faulty RAM. The crash happens in the RHIThread, the game's render thread.\n\nIs this what is happening to you? I have a RX9070  and 9800, and it is crashing alot."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579501337375146007"
+    },
+    {
+      "id": "1579501632981307404",
+      "ts": "2026-12-07T14:15:35.024Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Try resetting cache as a start. Also im removing all my mesa cache as a test. (edited)\nMonday, December 7, 2026 at 9:19 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Try resetting cache as a start. Also im removing all my mesa cache as a test. (edited)Monday, December 7, 2026 at 9:19 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579256124408995956",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579501632981307404"
+    },
+    {
+      "id": "1579604008988053525",
+      "ts": "2026-12-07T21:02:23.366Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "It will crash and say some other program took up memory and to check gnome settings, but nothing is open so I dont under stand cause in windows I had very little crashes this is almost 1h sometime 2 hrs and some times it will just freeze and I have to restart pc for anything to work.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "It will crash and say some other program took up memory and to check gnome settings, but nothing is open so I dont under stand cause in windows I had very little crashes this is almost 1h sometime 2 hrs and some times it will just freeze and I have to restart pc for anything to work."
+        }
+      ],
+      "links": [],
+      "replyTo": "1579501337375146007",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579604008988053525"
+    },
+    {
+      "id": "1579609490699853928",
+      "ts": "2026-12-07T21:24:10.308Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Same for me, im trying my best to troubleshoot",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Same for me, im trying my best to troubleshoot"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579604008988053525",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579609490699853928"
+    },
+    {
+      "id": "1579898292597297183",
+      "ts": "2026-12-08T16:31:46.046Z",
+      "author": "Jarre",
+      "authorKey": "fa24bb8a8e3bc317",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Hi guys. Is there any working solution to non-working voice chat? About a month ago I tried the one posted here way back, but it didn't worked for me.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hi guys. Is there any working solution to non-working voice chat? About a month ago I tried the one posted here way back, but it didn't worked for me."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579898292597297183"
+    },
+    {
+      "id": "1579898942185799792",
+      "ts": "2026-12-08T16:34:20.920Z",
+      "author": "Codename WA",
+      "authorKey": "fa30cae5507697d4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "⁠💾︱community-support-05⁠Community - Linux Support",
+      "segments": [
+        {
+          "type": "text",
+          "text": "⁠💾︱community-support-05⁠Community - Linux Support"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579898292597297183",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [
+        {
+          "text": "⁠💾︱community-support-05⁠Community - Linux Support",
+          "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1563204557368987788"
+        }
+      ],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579898942185799792"
+    },
+    {
+      "id": "1579901671067091128",
+      "ts": "2026-12-08T16:45:11.536Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "If you have an ai in your terminal it will fix it for you. You have to create a local Proton, which isn't the easiest thing to do.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "If you have an ai in your terminal it will fix it for you. You have to create a local Proton, which isn't the easiest thing to do."
+        }
+      ],
+      "links": [],
+      "replyTo": "1579898292597297183",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579901671067091128"
+    },
+    {
+      "id": "1579992154841817149",
+      "ts": "2026-12-08T22:44:44.549Z",
+      "author": "nebulouspotato",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "This is not needed anymore",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This is not needed anymore"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579898942185799792",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1579992154841817149"
+    },
+    {
+      "id": "1580072983412613213",
+      "ts": "2026-12-09T04:05:55.582Z",
+      "author": "Freya",
+      "authorKey": "4c06142d6305101c",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I was able to play longer, but still happens",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I was able to play longer, but still happens"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579483696338051265",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580072983412613213"
+    },
+    {
+      "id": "1580226989766344725",
+      "ts": "2026-12-09T14:17:53.558Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "maybe proton version?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "maybe proton version?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580072983412613213",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580226989766344725"
+    },
+    {
+      "id": "1580229575479394345",
+      "ts": "2026-12-09T14:28:10.040Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "ProtonGE10-34?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "ProtonGE10-34?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580229575479394345"
+    },
+    {
+      "id": "1580230453955272745",
+      "ts": "2026-12-09T14:31:39.485Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "if GE doesnt work, try Experimental",
+      "segments": [
+        {
+          "type": "text",
+          "text": "if GE doesnt work, try Experimental"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580230453955272745"
+    },
+    {
+      "id": "1580320867651555440",
+      "ts": "2026-12-09T20:30:55.790Z",
+      "author": "DELTA",
+      "authorKey": "3f681bf6c70ef7af",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "For me Proton-GE 11-17 works fine",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For me Proton-GE 11-17 works fine"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580320867651555440"
+    },
+    {
+      "id": "1580353797396635741",
+      "ts": "2026-12-09T22:41:46.853Z",
+      "author": "SentientPastrami",
+      "authorKey": "678b4bf9116fcbcb",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "oh is 11-17 out",
+      "segments": [
+        {
+          "type": "text",
+          "text": "oh is 11-17 out"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580353797396635741"
+    },
+    {
+      "id": "1580572818167570573",
+      "ts": "2026-12-10T13:12:05.474Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Can you tell us more about your setup? Distro, version, specs?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Can you tell us more about your setup? Distro, version, specs?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1578513142844100671",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580572818167570573"
+    },
+    {
+      "id": "1580573527810113588",
+      "ts": "2026-12-10T13:14:54.666Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Upsettingly, 0.5.2 doesn’t seem to have fixed my voip \n\nI also just realised that I can’t hear other people… that’s why they’ve just been running up real close to me just to wave and stare for a while.  \n\nI don’t want to run the console stuff, especially if not needed. Is anyone else still not able to use/hear voip stuff?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Upsettingly, 0.5.2 doesn’t seem to have fixed my voip \n\nI also just realised that I can’t hear other people… that’s why they’ve just been running up real close to me just to wave and stare for a while.  :01_GZW_Facepalm:  \n\nI don’t want to run the console stuff, especially if not needed. Is anyone else still not able to use/hear voip stuff?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1579898942185799792",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580573527810113588"
+    },
+    {
+      "id": "1580573921378435173",
+      "ts": "2026-12-10T13:16:28.500Z",
+      "author": "Codename WA",
+      "authorKey": "fa30cae5507697d4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "What is your distro? The plug in worked when it was a problem and the last update didn't need to have the plug in reinstalled. \n\nRunning fedora 45",
+      "segments": [
+        {
+          "type": "text",
+          "text": "What is your distro? The plug in worked when it was a problem and the last update didn't need to have the plug in reinstalled. \n\nRunning fedora 45"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580573527810113588",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580573921378435173"
     }
   ]
 }
