@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-10T14:01:57.360Z",
-  "messageCount": 1080,
+  "scrapedAt": "2026-12-11T10:48:30.490Z",
+  "messageCount": 1086,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -472,7 +472,7 @@
     {
       "id": "1562984149311164568",
       "ts": "2026-10-23T00:21:00.037Z",
-      "author": "HorrificBeauty",
+      "author": "Majestic Monstrosity",
       "authorKey": "d88da43413c15144",
       "kind": "human",
       "isStarter": false,
@@ -1097,8 +1097,8 @@
     {
       "id": "1563085167889875029",
       "ts": "2026-10-23T07:02:24.743Z",
-      "author": "[MFG] bluMEAT",
-      "authorKey": "f3e12438209c082f",
+      "author": "blufor",
+      "authorKey": "c552a9d19454cd33",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -1143,8 +1143,8 @@
     {
       "id": "1563090061988204555",
       "ts": "2026-10-23T07:21:51.587Z",
-      "author": "[MFG] bluMEAT",
-      "authorKey": "6cab392a25627c3d",
+      "author": "blufor",
+      "authorKey": "c552a9d19454cd33",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24896,7 +24896,7 @@
         }
       ],
       "links": [],
-      "replyTo": null,
+      "replyTo": "1565138913184587870",
       "attachments": [],
       "embeds": [],
       "mentions": [],
@@ -25183,6 +25183,144 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580573921378435173"
+    },
+    {
+      "id": "1580641543826575364",
+      "ts": "2026-12-10T17:45:10.948Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I’m fedora 45 also (Kde). Maybe the bindings are wrong. I never did the fix from the channel though. Not sure if that’s an issue. Also I’m using proton ge",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I’m fedora 45 also (Kde). Maybe the bindings are wrong. I never did the fix from the channel though. Not sure if that’s an issue. Also I’m using proton ge"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580573921378435173",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580641543826575364"
+    },
+    {
+      "id": "1580674294252314886",
+      "ts": "2026-12-10T19:55:19.258Z",
+      "author": "Codename WA",
+      "authorKey": "fa30cae5507697d4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Only difference between us seems to be the Proton used, but I'm flipping between experimental, best compatibility and whatever is the newest. Check your voip settings and if that doesn't work reinstall the voip fix plug in from the github links. If you look up my chats in this channel specifically I was walked through the install",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Only difference between us seems to be the Proton used, but I'm flipping between experimental, best compatibility and whatever is the newest. Check your voip settings and if that doesn't work reinstall the voip fix plug in from the github links. If you look up my chats in this channel specifically I was walked through the install"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580674294252314886"
+    },
+    {
+      "id": "1580690916254023813",
+      "ts": "2026-12-10T21:01:22.252Z",
+      "author": "nebulouspotato",
+      "authorKey": "fa30cae5507697d4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Which proton version are you using?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Which proton version are you using?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580573527810113588",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580690916254023813"
+    },
+    {
+      "id": "1580838398682333227",
+      "ts": "2026-12-11T06:47:24.803Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Ge",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Ge"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580690916254023813",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580838398682333227"
+    },
+    {
+      "id": "1580838420316422167",
+      "ts": "2026-12-11T06:47:29.961Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "For hdr",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For hdr"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580838420316422167"
+    },
+    {
+      "id": "1580838502558474271",
+      "ts": "2026-12-11T06:47:49.569Z",
+      "author": "nebulouspotato",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Sure, but which version?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Sure, but which version?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580838502558474271"
     }
   ]
 }
