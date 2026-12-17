@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-11T10:48:30.490Z",
-  "messageCount": 1086,
+  "scrapedAt": "2026-12-17T13:52:59.784Z",
+  "messageCount": 1108,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -58,7 +58,7 @@
     {
       "id": "1562748695668072569",
       "ts": "2026-10-22T08:45:23.514Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -104,7 +104,7 @@
     {
       "id": "1562749593597247509",
       "ts": "2026-10-22T08:48:57.597Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -127,7 +127,7 @@
     {
       "id": "1562749725810368573",
       "ts": "2026-10-22T08:49:29.119Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -196,7 +196,7 @@
     {
       "id": "1562750027237953537",
       "ts": "2026-10-22T08:50:40.985Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -1097,8 +1097,8 @@
     {
       "id": "1563085167889875029",
       "ts": "2026-10-23T07:02:24.743Z",
-      "author": "blufor",
-      "authorKey": "c552a9d19454cd33",
+      "author": "[MFG] bluMEAT",
+      "authorKey": "f3e12438209c082f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -1143,8 +1143,8 @@
     {
       "id": "1563090061988204555",
       "ts": "2026-10-23T07:21:51.587Z",
-      "author": "blufor",
-      "authorKey": "c552a9d19454cd33",
+      "author": "[MFG] bluMEAT",
+      "authorKey": "6cab392a25627c3d",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -2010,7 +2010,7 @@
     {
       "id": "1563270698024308819",
       "ts": "2026-10-23T19:19:38.574Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -2723,7 +2723,7 @@
     {
       "id": "1563452439300931675",
       "ts": "2026-10-24T07:21:49.071Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -2751,7 +2751,7 @@
     {
       "id": "1563452482636488715",
       "ts": "2026-10-24T07:21:59.403Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4074,7 +4074,7 @@
     {
       "id": "1563690571661443093",
       "ts": "2026-10-24T23:08:04.250Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4166,7 +4166,7 @@
     {
       "id": "1563690842978525265",
       "ts": "2026-10-24T23:09:08.937Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4189,7 +4189,7 @@
     {
       "id": "1563690959995281529",
       "ts": "2026-10-24T23:09:36.836Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4212,7 +4212,7 @@
     {
       "id": "1563691212886515743",
       "ts": "2026-10-24T23:10:37.130Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4258,7 +4258,7 @@
     {
       "id": "1563691502058606593",
       "ts": "2026-10-24T23:11:46.074Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4442,7 +4442,7 @@
     {
       "id": "1563856360485949491",
       "ts": "2026-10-25T10:06:51.386Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4580,7 +4580,7 @@
     {
       "id": "1564138070154944535",
       "ts": "2026-10-26T04:46:16.205Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4603,7 +4603,7 @@
     {
       "id": "1564138123401629697",
       "ts": "2026-10-26T04:46:28.900Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -4695,7 +4695,7 @@
     {
       "id": "1564214306827014214",
       "ts": "2026-10-26T09:49:12.444Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -9279,7 +9279,7 @@
     {
       "id": "1566077041894236272",
       "ts": "2026-10-31T13:11:03.092Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23622,7 +23622,7 @@
     {
       "id": "1578299797113143348",
       "ts": "2026-12-04T06:39:55.024Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23645,7 +23645,7 @@
     {
       "id": "1578300159966584913",
       "ts": "2026-12-04T06:41:21.535Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23691,7 +23691,7 @@
     {
       "id": "1578301305267683500",
       "ts": "2026-12-04T06:45:54.596Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23737,7 +23737,7 @@
     {
       "id": "1578301451908681880",
       "ts": "2026-12-04T06:46:29.558Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23760,7 +23760,7 @@
     {
       "id": "1578301681534246974",
       "ts": "2026-12-04T06:47:24.305Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23808,7 +23808,7 @@
     {
       "id": "1578302175350620292",
       "ts": "2026-12-04T06:49:22.040Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -23946,7 +23946,7 @@
     {
       "id": "1578421542419693672",
       "ts": "2026-12-04T14:43:41.367Z",
-      "author": "Red White Yellow",
+      "author": "RedWhiteYellow",
       "authorKey": "f281e4ada5af3967",
       "kind": "human",
       "isStarter": false,
@@ -25321,6 +25321,512 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580838502558474271"
+    },
+    {
+      "id": "1580950915056402473",
+      "ts": "2026-12-11T14:14:30.797Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Oh… no idea. I think it auto updates. Is there a version it wouldn’t work on?\n\nI only set it up to get HDR working with my new monitor maybe 3 months ago, so the oldest is that, but I think it does auto-update.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Oh… no idea. I think it auto updates. Is there a version it wouldn’t work on?\n\nI only set it up to get HDR working with my new monitor maybe 3 months ago, so the oldest is that, but I think it does auto-update."
+        }
+      ],
+      "links": [],
+      "replyTo": "1580838502558474271",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580950915056402473"
+    },
+    {
+      "id": "1580972239468105860",
+      "ts": "2026-12-11T15:39:14.933Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "GE doesn’t auto update natively you need to do it yourself",
+      "segments": [
+        {
+          "type": "text",
+          "text": "GE doesn’t auto update natively you need to do it yourself"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580972239468105860"
+    },
+    {
+      "id": "1580975270188294277",
+      "ts": "2026-12-11T15:51:17.513Z",
+      "author": "nebulouspotato",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I would try to get the latest and see if that solves your voip issue\nit should just work now out of the box, and does for me",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I would try to get the latest and see if that solves your voip issue\nit should just work now out of the box, and does for me"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580975270188294277"
+    },
+    {
+      "id": "1580982168912658514",
+      "ts": "2026-12-11T16:18:42.297Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Oh damn. I'll try to remember the app i installed it with and update it",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Oh damn. I'll try to remember the app i installed it with and update it"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580972239468105860",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580982168912658514"
+    },
+    {
+      "id": "1580982400568008795",
+      "ts": "2026-12-11T16:19:37.528Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "If you installed it via your system package manager it might \"autoupdate\" with your system but that is very bad idea (edited)\nFriday, December 11, 2026 at 11:19 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "If you installed it via your system package manager it might \"autoupdate\" with your system but that is very bad idea (edited)Friday, December 11, 2026 at 11:19 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1580982168912658514",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580982400568008795"
+    },
+    {
+      "id": "1580982701928743084",
+      "ts": "2026-12-11T16:20:49.378Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "No, it was some third party thing i found in a tutorial.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "No, it was some third party thing i found in a tutorial."
+        }
+      ],
+      "links": [],
+      "replyTo": "1580982400568008795",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580982701928743084"
+    },
+    {
+      "id": "1580982756228210699",
+      "ts": "2026-12-11T16:21:02.324Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "try proton-up-qt",
+      "segments": [
+        {
+          "type": "text",
+          "text": "try proton-up-qt"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580982756228210699"
+    },
+    {
+      "id": "1580982776604393634",
+      "ts": "2026-12-11T16:21:07.182Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "it's most popular one",
+      "segments": [
+        {
+          "type": "text",
+          "text": "it's most popular one"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580982776604393634"
+    },
+    {
+      "id": "1580992463907069953",
+      "ts": "2026-12-11T16:59:36.815Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Lovely. That was indeed what i was using. I was on 11-5 and am now running 11-17\n\nAnd i now get the little green mic icon when I press z\n\nHowever no one in camp is responding so either they're all a bunch of smelly jerks or there's still something to fix.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lovely. That was indeed what i was using. I was on 11-5 and am now running 11-17\n\nAnd i now get the little green mic icon when I press z\n\nHowever no one in camp is responding so either they're all a bunch of smelly jerks or there's still something to fix."
+        }
+      ],
+      "links": [],
+      "replyTo": "1580982756228210699",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580992463907069953"
+    },
+    {
+      "id": "1580994324043403335",
+      "ts": "2026-12-11T17:07:00.306Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Thanks so much!",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Thanks so much!"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1580994324043403335"
+    },
+    {
+      "id": "1581004024251940956",
+      "ts": "2026-12-11T17:45:33.016Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "If you get the mic, you're g2g.   at least, as far as connecting to Odin.     Now, you could have the wrong mic selected.. but it people in camp are 100% a bunch of smelly jerks.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "If you get the mic, you're g2g.   at least, as far as connecting to Odin.     Now, you could have the wrong mic selected.. but it people in camp are 100% a bunch of smelly jerks."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1581004024251940956"
+    },
+    {
+      "id": "1581007450428018760",
+      "ts": "2026-12-11T17:59:09.880Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Did voip break again cause Z wont work",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Did voip break again cause Z wont work"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1581007450428018760"
+    },
+    {
+      "id": "1581008205595672789",
+      "ts": "2026-12-11T18:02:09.926Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "also no one can hear me",
+      "segments": [
+        {
+          "type": "text",
+          "text": "also no one can hear me"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1581008205595672789"
+    },
+    {
+      "id": "1581015594365358172",
+      "ts": "2026-12-11T18:31:31.546Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "half of them are afk tho",
+      "segments": [
+        {
+          "type": "text",
+          "text": "half of them are afk tho"
+        }
+      ],
+      "links": [],
+      "replyTo": "1581004024251940956",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1581015594365358172"
+    },
+    {
+      "id": "1581028777591316582",
+      "ts": "2026-12-11T19:23:54.672Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I didn't have my mic plugged in when the game loaded so maybe that caused an issue. I'll try again tomorrow.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I didn't have my mic plugged in when the game loaded so maybe that caused an issue. I'll try again tomorrow."
+        }
+      ],
+      "links": [],
+      "replyTo": "1581004024251940956",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1581028777591316582"
+    },
+    {
+      "id": "1581041099387048119",
+      "ts": "2026-12-11T20:12:52.417Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "There you have it.. confirmed smelly jerks.    /S",
+      "segments": [
+        {
+          "type": "text",
+          "text": "There you have it.. confirmed smelly jerks.   😛   /S"
+        }
+      ],
+      "links": [],
+      "replyTo": "1581015594365358172",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1581041099387048119"
+    },
+    {
+      "id": "1582855234542370959",
+      "ts": "2026-12-16T20:21:35.943Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Anyone else having contrast/hdr issues in 0.5.3?\n\nMy dark greys are impenetrable black for some reason. Sucks in wooded areas.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Anyone else having contrast/hdr issues in 0.5.3?\n\nMy dark greys are impenetrable black for some reason. Sucks in wooded areas."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1582855234542370959"
+    },
+    {
+      "id": "1582859650573934722",
+      "ts": "2026-12-16T20:39:08.807Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "",
+      "segments": [],
+      "links": [],
+      "replyTo": null,
+      "attachments": [
+        {
+          "name": "2d3c4fad-f735-4308-a4ab-6f9df32b0ca8.jpg",
+          "type": "image"
+        }
+      ],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1582859650573934722"
+    },
+    {
+      "id": "1582859790214889605",
+      "ts": "2026-12-16T20:39:42.100Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "(Sorry for blur. I know it's dumb to take a photo of a monitor)",
+      "segments": [
+        {
+          "type": "text",
+          "text": "(Sorry for blur. I know it's dumb to take a photo of a monitor)"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1582859790214889605"
+    },
+    {
+      "id": "1582968541362135104",
+      "ts": "2026-12-17T03:51:50.394Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "is anyones game play more glitchy since the this update...Other was running pretty good no lag no its really bad",
+      "segments": [
+        {
+          "type": "text",
+          "text": "is anyones game play more glitchy since the this update...Other was running pretty good no lag no its really bad"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1582968541362135104"
+    },
+    {
+      "id": "1583056780412588154",
+      "ts": "2026-12-17T09:42:28.223Z",
+      "author": "nebulouspotato",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I've noticed no difference",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I've noticed no difference"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583056780412588154"
+    },
+    {
+      "id": "1583063410986455135",
+      "ts": "2026-12-17T10:08:49.075Z",
+      "author": "Olisterno",
+      "authorKey": "2f31056f069a1888",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Under fedora proton ge11-19 doesnt work. It helps by me only proton hotfix by the way.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Under fedora proton ge11-19 doesnt work. It helps by me only proton hotfix by the way."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583063410986455135"
     }
   ]
 }
