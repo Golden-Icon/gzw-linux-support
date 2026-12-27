@@ -6,9 +6,12 @@
     "test": "node --test tests/",
     "serve": "npx --yes serve -l 8080 .",
     "ingest": "node scripts/ingest.mjs",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "update": "node scripts/update.mjs",
+    "update:login": "node scripts/update.mjs --login"
   },
   "devDependencies": {
-    "minisearch": "^7.1.2"
+    "minisearch": "^7.1.2",
+    "playwright-core": "^1.66.1"
   }
 }

@@ -12,7 +12,7 @@ A fast, static search page for the **Community - Linux Support** thread on the G
 - Filters by author, date range, code blocks and attachments; sorts by relevance, newest or oldest.
 - Highlights the matching text and can show ±2 surrounding messages for context.
 - Links every result back to the original Discord message, with a copyable permalink.
-- Shows the snapshot date and message count, plus a **Refresh data** button that reloads the latest committed snapshot.
+- Shows the snapshot date and message count.
 
 No backend, no tracking, no third-party requests.
 
@@ -26,16 +26,28 @@ Keyboard: `/` focuses the search box, `Esc` clears it, `Enter` opens the first r
 
 The page is static: it cannot read Discord at runtime. Freshness comes from re-scraping and committing a new snapshot.
 
-1. Open the thread in a logged-in Discord web session.
-2. Paste `scripts/scrape.browser.js` into the DevTools console. It scrolls from the newest message back to the starter and downloads `gzw-linux-support.json`.
-3. Ingest and validate it:
+One-time setup:
 
-   ```bash
-   node scripts/ingest.mjs ~/Downloads/gzw-linux-support.json
-   npm run verify
-   ```
+1. Install dependencies (`npm install`) and make sure Playwright's Chromium is available (or set `GZW_CHROMIUM` to a Chromium-based browser binary).
+2. Run `npm run update:login`. A browser opens; log in to Discord, open the thread, then press Enter in the terminal to save the session.
+3. Authenticate `gh` with access to the repository (`gh auth status`), and make sure `git` can push.
 
-4. Commit `data/messages.json`. GitHub Pages redeploys, and the **Refresh data** button picks it up.
+Then every update is one command:
+
+```bash
+npm run update
+```
+
+It opens the thread in a headless browser with the saved session, runs the scraper over the whole thread, ingests and validates the result, runs the tests, commits only `data/messages.json`, pushes, waits for GitHub Pages to publish, confirms the live snapshot, and prints the site link.
+
+Useful variants:
+
+```bash
+npm run update -- --dry-run   # scrape and validate only; no commit or push
+npm run update -- --no-push   # commit locally; no push or Pages check
+```
+
+If the saved Discord session expires, the command stops and tells you to run `npm run update:login` again.
 
 `ingest.mjs` refuses a scrape that is missing the starter message or the previous newest message, so a partial scrape cannot overwrite good data.
 
