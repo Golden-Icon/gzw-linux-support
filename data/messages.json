@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-17T13:52:59.784Z",
-  "messageCount": 1108,
+  "scrapedAt": "2026-12-27T01:06:21.481Z",
+  "messageCount": 1200,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -19539,11 +19539,11 @@
       "kind": "human",
       "isStarter": false,
       "isOp": false,
-      "content": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠Reading anything ( sticky's, le…",
+      "content": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠unknown",
       "segments": [
         {
           "type": "text",
-          "text": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠Reading anything ( sticky's, le…"
+          "text": "Oh man, I wish I knew about this thread before starting my own. Could use some help/suggestions on how to remedy a problem I am having: ⁠unknown"
         }
       ],
       "links": [],
@@ -25827,6 +25827,2123 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583063410986455135"
+    },
+    {
+      "id": "1583290108151595140",
+      "ts": "2026-12-18T01:09:37.891Z",
+      "author": "ᵢᵢgᵤy",
+      "authorKey": "4571c26f9ccf0a34",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "yes",
+      "segments": [
+        {
+          "type": "text",
+          "text": "yes"
+        }
+      ],
+      "links": [],
+      "replyTo": "1582968541362135104",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583290108151595140"
+    },
+    {
+      "id": "1583290121094963224",
+      "ts": "2026-12-18T01:09:40.977Z",
+      "author": "ᵢᵢgᵤy",
+      "authorKey": "4571c26f9ccf0a34",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "its insane",
+      "segments": [
+        {
+          "type": "text",
+          "text": "its insane"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583290121094963224"
+    },
+    {
+      "id": "1583290126136508429",
+      "ts": "2026-12-18T01:09:42.179Z",
+      "author": "ᵢᵢgᵤy",
+      "authorKey": "4571c26f9ccf0a34",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "20 fpsd",
+      "segments": [
+        {
+          "type": "text",
+          "text": "20 fpsd"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583290126136508429"
+    },
+    {
+      "id": "1583314424666652723",
+      "ts": "2026-12-18T02:46:15.400Z",
+      "author": "Hex Maniac",
+      "authorKey": "618af2738f9b3486",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "hello linux friends!\nrunning Arch over here, with a 2070 SUPER (8gig VRAM), 16.0 GiB of RAM, and an Intel Core i5-9600kx6 processor. Are there any tweaks or repositories that I could look at to improve performance? The only way i've gotten it to run reliably was by dualbooting Windows and playing there; but that's a bit of a hassle. I should also mention that my PC is quite old in terms of amount of use, so it could just generally be a performance issue.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "hello linux friends!\nrunning Arch over here, with a 2070 SUPER (8gig VRAM), 16.0 GiB of RAM, and an Intel Core i5-9600kx6 processor. Are there any tweaks or repositories that I could look at to improve performance? The only way i've gotten it to run reliably was by dualbooting Windows and playing there; but that's a bit of a hassle. I should also mention that my PC is quite old in terms of amount of use, so it could just generally be a performance issue."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583314424666652723"
+    },
+    {
+      "id": "1583314716422570026",
+      "ts": "2026-12-18T02:47:24.960Z",
+      "author": "Hex Maniac",
+      "authorKey": "618af2738f9b3486",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Do you have your contrast and saturation tweaked to the max or something? Could also be generating the shaders",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Do you have your contrast and saturation tweaked to the max or something? Could also be generating the shaders"
+        }
+      ],
+      "links": [],
+      "replyTo": "1582855234542370959",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583314716422570026"
+    },
+    {
+      "id": "1583332213125029961",
+      "ts": "2026-12-18T03:56:56.499Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I went back to windows and no frame drops no crashes and runs smooth I dont think this game is ready for linux just yet.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I went back to windows and no frame drops no crashes and runs smooth I dont think this game is ready for linux just yet."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583332213125029961"
+    },
+    {
+      "id": "1583439627552034837",
+      "ts": "2026-12-18T11:03:46.094Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "12 days ago you were asked for logs so we could troubleshoot.. you've yet to manage that.   Out of all your comments, you haven't given a SINGLE statement  of information that can be used to help you in any level.    You might not be ready for linux yet.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "12 days ago you were asked for logs so we could troubleshoot.. you've yet to manage that.   Out of all your comments, you haven't given a SINGLE statement  of information that can be used to help you in any level.    You might not be ready for linux yet."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583332213125029961",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583439627552034837"
+    },
+    {
+      "id": "1583439789804490767",
+      "ts": "2026-12-18T11:04:24.778Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'm currently running 11-19 and it seems to be working fine now. Not sure what about it \"doesnt work\" for other people",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'm currently running 11-19 and it seems to be working fine now. Not sure what about it \"doesnt work\" for other people"
+        }
+      ],
+      "links": [],
+      "replyTo": "1583063410986455135",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583439789804490767"
+    },
+    {
+      "id": "1583439880384544821",
+      "ts": "2026-12-18T11:04:46.374Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "unfortunately Jim,  the downside of removing the old support thread is showing it's ugly face.   We covered calibrating for HDR exhaustively during the .4 patch.  And now we no longer have that information available.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "unfortunately Jim,  the downside of removing the old support thread is showing it's ugly face.   We covered calibrating for HDR exhaustively during the .4 patch.  And now we no longer have that information available."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583439880384544821"
+    },
+    {
+      "id": "1583440108726657077",
+      "ts": "2026-12-18T11:05:40.815Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Not at all. I upgraded my proton ge version and left steam for a couple of days to find shaders and drivers etc \"naturally\" and it seems to be fine again",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Not at all. I upgraded my proton ge version and left steam for a couple of days to find shaders and drivers etc \"naturally\" and it seems to be fine again"
+        }
+      ],
+      "links": [],
+      "replyTo": "1583314716422570026",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583440108726657077"
+    },
+    {
+      "id": "1583440575036657697",
+      "ts": "2026-12-18T11:07:31.992Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Oh damn. Well it seems to be fine now anyway.\n\nI didn't play for like a week and then came back for jungle shells (0.5.3) and noticed some odd behaviour (like hdr turning on and off on the loading screen) also. It seems to have settled with some time ajd updates though.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Oh damn. Well it seems to be fine now anyway.\n\nI didn't play for like a week and then came back for jungle shells (0.5.3) and noticed some odd behaviour (like hdr turning on and off on the loading screen) also. It seems to have settled with some time ajd updates though."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583439880384544821",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583440575036657697"
+    },
+    {
+      "id": "1583441230157709354",
+      "ts": "2026-12-18T11:10:08.185Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Just dropping expensive settings and upping upscaling. There's unfortunately no magic trick. It's getting better every update, at least",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Just dropping expensive settings and upping upscaling. There's unfortunately no magic trick. It's getting better every update, at least"
+        }
+      ],
+      "links": [],
+      "replyTo": "1583314424666652723",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583441230157709354"
+    },
+    {
+      "id": "1583441599164186736",
+      "ts": "2026-12-18T11:11:36.163Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Youtubers like glizzy (I forget his full name) or dammitbennet  have some videos about what settings can he dropped with minimal quality loss",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Youtubers like glizzy (I forget his full name) or dammitbennet  have some videos about what settings can he dropped with minimal quality loss"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583441599164186736"
+    },
+    {
+      "id": "1583441792806690857",
+      "ts": "2026-12-18T11:12:22.331Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "SaintGlizzy IIRC.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "SaintGlizzy IIRC."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583441792806690857"
+    },
+    {
+      "id": "1583522857391099905",
+      "ts": "2026-12-18T16:34:29.634Z",
+      "author": "Indy409 𒅌",
+      "authorKey": "ec0d1767340ab8e1",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "My logs kept saying memory pressure I worked it out with chatgpt and did a bunch of test when the game is running changed protons I have 16 gb ram so that was not giving enough ram but for some reason linux was not allocating space for the game, but windows does that better. So ultimately it just kept crashing my game at worst parts when I was in a firefight or flying out on the heli..",
+      "segments": [
+        {
+          "type": "text",
+          "text": "My logs kept saying memory pressure I worked it out with chatgpt and did a bunch of test when the game is running changed protons I have 16 gb ram so that was not giving enough ram but for some reason linux was not allocating space for the game, but windows does that better. So ultimately it just kept crashing my game at worst parts when I was in a firefight or flying out on the heli.."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583439627552034837",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583522857391099905"
+    },
+    {
+      "id": "1583526370397393000",
+      "ts": "2026-12-18T16:48:27.200Z",
+      "author": "AngryGoat.        Cheese enjoyer",
+      "authorKey": "6fb2d15e858418f8",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I havnt swapped to Linux yet but Im gonna cuz fuck windows\nI only use it for gaming and videos \nWhat should I use cashyos or bazite",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I havnt swapped to Linux yet but Im gonna cuz fuck windows\nI only use it for gaming and videos \nWhat should I use cashyos or bazite"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583526370397393000"
+    },
+    {
+      "id": "1583537174429835456",
+      "ts": "2026-12-18T17:31:23.082Z",
+      "author": "chrismisballs",
+      "authorKey": "668fa5934bec6867",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "If youve never used linux, I would try those and other distributions if you can spare the time, each distribution has it's feel and uses.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "If youve never used linux, I would try those and other distributions if you can spare the time, each distribution has it's feel and uses."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583537174429835456"
+    },
+    {
+      "id": "1583537364612030485",
+      "ts": "2026-12-18T17:32:08.425Z",
+      "author": "chrismisballs",
+      "authorKey": "668fa5934bec6867",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Lots of people been using Cachyos, I use ubuntu, I think goldenlcon uses arch",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lots of people been using Cachyos, I use ubuntu, I think goldenlcon uses arch"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583537364612030485"
+    },
+    {
+      "id": "1583537504387203114",
+      "ts": "2026-12-18T17:32:41.750Z",
+      "author": "chrismisballs",
+      "authorKey": "668fa5934bec6867",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Checkout grayzone on protondb and see what people are using to get an idea (edited)\nFriday, December 18, 2026 at 12:32 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Checkout grayzone on protondb and see what people are using to get an idea (edited)Friday, December 18, 2026 at 12:32 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583537504387203114"
+    },
+    {
+      "id": "1583541933110730763",
+      "ts": "2026-12-18T17:50:17.640Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "out of those two, cachy..  avoid immutable 'gaming' os' like they're the plague.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "out of those two, cachy..  avoid immutable 'gaming' os' like they're the plague."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583526370397393000",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583541933110730763"
+    },
+    {
+      "id": "1583542067219407000",
+      "ts": "2026-12-18T17:50:49.614Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "if you do decide to go to bazzite.. warm up your searching skills for fixes to make things work correctly.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "if you do decide to go to bazzite.. warm up your searching skills for fixes to make things work correctly."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583542067219407000"
+    },
+    {
+      "id": "1583546840664510587",
+      "ts": "2026-12-18T18:09:47.692Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "cachy (arch) for gaming.. mint for production.  And unfortunately,  stuck with windows for my work machine.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "cachy (arch) for gaming.. mint for production.  And unfortunately,  stuck with windows for my work machine."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583537364612030485",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583546840664510587"
+    },
+    {
+      "id": "1583551260617875457",
+      "ts": "2026-12-18T18:27:21.491Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I throw in Fedora",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I throw in Fedora"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583551260617875457"
+    },
+    {
+      "id": "1583551453061185659",
+      "ts": "2026-12-18T18:28:07.373Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Yeah, I like Fedora, but I've seen quite a few folks having issues trying to game with it.   Could 100% be happenstance.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Yeah, I like Fedora, but I've seen quite a few folks having issues trying to game with it.   Could 100% be happenstance."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583551453061185659"
+    },
+    {
+      "id": "1583555965163274322",
+      "ts": "2026-12-18T18:46:03.142Z",
+      "author": "chrismisballs",
+      "authorKey": "668fa5934bec6867",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "",
+      "segments": [],
+      "links": [],
+      "replyTo": "1583546840664510587",
+      "attachments": [],
+      "embeds": [
+        {
+          "url": "https://klipy.com/gifs/alright-matthew-mc-conaughey"
+        }
+      ],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583555965163274322"
+    },
+    {
+      "id": "1583562498601123921",
+      "ts": "2026-12-18T19:12:00.835Z",
+      "author": "Oelmuvun",
+      "authorKey": "3a918e4e108e74b4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'm having a good experience on Fedora KDE.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'm having a good experience on Fedora KDE."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583551453061185659",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583562498601123921"
+    },
+    {
+      "id": "1583571069133005043",
+      "ts": "2026-12-18T19:46:04.209Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "do cachyOS\nimmutable distros are a pain in the ass to fix broken stuff",
+      "segments": [
+        {
+          "type": "text",
+          "text": "do cachyOS\nimmutable distros are a pain in the ass to fix broken stuff"
+        }
+      ],
+      "links": [],
+      "replyTo": "1583526370397393000",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583571069133005043"
+    },
+    {
+      "id": "1583571653315788832",
+      "ts": "2026-12-18T19:48:23.489Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "cachyOS is blazingly fast, also theres their own proton and kernel optimized for gaming (edited)\nFriday, December 18, 2026 at 2:48 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "cachyOS is blazingly fast, also theres their own proton and kernel optimized for gaming (edited)Friday, December 18, 2026 at 2:48 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583571653315788832"
+    },
+    {
+      "id": "1583571805032157296",
+      "ts": "2026-12-18T19:48:59.661Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "its also easy to do maintenance since it is arch based (edited)\nFriday, December 18, 2026 at 3:12 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "its also easy to do maintenance since it is arch based (edited)Friday, December 18, 2026 at 3:12 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583571805032157296"
+    },
+    {
+      "id": "1583581259571929109",
+      "ts": "2026-12-18T20:26:33.799Z",
+      "author": "AngryGoat.        Cheese enjoyer",
+      "authorKey": "6fb2d15e858418f8",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'll take a look at cachy",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'll take a look at cachy"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583581259571929109"
+    },
+    {
+      "id": "1583590283604398102",
+      "ts": "2026-12-18T21:02:25.296Z",
+      "author": "Bonk",
+      "authorKey": "e302f289c46068c2",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Been using Bazzite havent had any issues with the os (edited)\nFriday, December 18, 2026 at 4:02 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Been using Bazzite havent had any issues with the os (edited)Friday, December 18, 2026 at 4:02 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1583526370397393000",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583590283604398102"
+    },
+    {
+      "id": "1583632154733060280",
+      "ts": "2026-12-18T23:48:48.151Z",
+      "author": "RedWhiteYellow",
+      "authorKey": "f281e4ada5af3967",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I've enjoyed fedora but also I could absolutely see some people having esoteric issues with it.\n\nIn my case it wrote gibberish in the fstab but i was able manually fix it so my drives would mount properly... If that can happen I'm sure all sorts of other things can.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I've enjoyed fedora but also I could absolutely see some people having esoteric issues with it.\n\nIn my case it wrote gibberish in the fstab but i was able manually fix it so my drives would mount properly... If that can happen I'm sure all sorts of other things can."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583551453061185659",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583632154733060280"
+    },
+    {
+      "id": "1583782893216595980",
+      "ts": "2026-12-19T09:47:47.006Z",
+      "author": "Olisterno",
+      "authorKey": "2f31056f069a1888",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "It doesnt start the game. \n\nActually i dont tested again since i  have got proton exp. I could be work now again.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "It doesnt start the game. \n\nActually i dont tested again since i  have got proton exp. I could be work now again."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583439789804490767",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583782893216595980"
+    },
+    {
+      "id": "1583888889800822966",
+      "ts": "2026-12-19T16:48:58.561Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Ok so now if i start the game with 100% brightness, that's when it happens. Presumably some auto-adjust thing kicking in.\n\nIf i start at 50% (normal use is 30%) then it seems happy.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Ok so now if i start the game with 100% brightness, that's when it happens. Presumably some auto-adjust thing kicking in.\n\nIf i start at 50% (normal use is 30%) then it seems happy."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583314716422570026",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583888889800822966"
+    },
+    {
+      "id": "1583889008516272169",
+      "ts": "2026-12-19T16:49:26.865Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I then boost it to 100% after the main menu loads",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I then boost it to 100% after the main menu loads"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583889008516272169"
+    },
+    {
+      "id": "1583890366627848349",
+      "ts": "2026-12-19T16:54:50.664Z",
+      "author": "Hex Maniac",
+      "authorKey": "618af2738f9b3486",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "huh, interesting",
+      "segments": [
+        {
+          "type": "text",
+          "text": "huh, interesting"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1583890366627848349"
+    },
+    {
+      "id": "1584162029445324975",
+      "ts": "2026-12-20T10:54:20.127Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "A lot of games (eg mass effect legendary) won't detect hdr after load.\n\nSo if i forgot to turn my brightness up to \"gaming\" level before i started the game, I'd have to close and reopen it.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "A lot of games (eg mass effect legendary) won't detect hdr after load.\n\nSo if i forgot to turn my brightness up to \"gaming\" level before i started the game, I'd have to close and reopen it."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583890366627848349",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584162029445324975"
+    },
+    {
+      "id": "1584162257074520154",
+      "ts": "2026-12-20T10:55:14.398Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Very frustrating. Do you have any loading parameters in the steam settings? Sometimes they can help/cause a failure to boot",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Very frustrating. Do you have any loading parameters in the steam settings? Sometimes they can help/cause a failure to boot"
+        }
+      ],
+      "links": [],
+      "replyTo": "1583782893216595980",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584162257074520154"
+    },
+    {
+      "id": "1584162323311108128",
+      "ts": "2026-12-20T10:55:30.190Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "For example hdr or wayland",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For example hdr or wayland"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584162323311108128"
+    },
+    {
+      "id": "1584179781325561977",
+      "ts": "2026-12-20T12:04:52.505Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Just try out each distro and, in the end, choose the one you like. Everyone recommends something different; the Linux community is very strange and everyone has their own personal preferences. So, simply give the various distros a try.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Just try out each distro and, in the end, choose the one you like. Everyone recommends something different; the Linux community is very strange and everyone has their own personal preferences. So, simply give the various distros a try."
+        }
+      ],
+      "links": [],
+      "replyTo": "1583526370397393000",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584179781325561977"
+    },
+    {
+      "id": "1584192229830955063",
+      "ts": "2026-12-20T12:54:20.460Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "lulz wtf... i edited my message and bot timed me out?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "lulz wtf... i edited my message and bot timed me out?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192229830955063"
+    },
+    {
+      "id": "1584192349146456176",
+      "ts": "2026-12-20T12:54:48.907Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "that’s strange",
+      "segments": [
+        {
+          "type": "text",
+          "text": "that’s strange"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192349146456176"
+    },
+    {
+      "id": "1584192661093613579",
+      "ts": "2026-12-20T12:56:03.281Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "it said \"you're sending too many similar messages\"",
+      "segments": [
+        {
+          "type": "text",
+          "text": "it said \"you're sending too many similar messages\""
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192661093613579"
+    },
+    {
+      "id": "1584192700083863584",
+      "ts": "2026-12-20T12:56:12.577Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "it seems to have detected the edit as, like, a re-send?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "it seems to have detected the edit as, like, a re-send?"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192700083863584"
+    },
+    {
+      "id": "1584192718261977090",
+      "ts": "2026-12-20T12:56:16.911Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "i dunno, bot's broken",
+      "segments": [
+        {
+          "type": "text",
+          "text": "i dunno, bot's broken"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192718261977090"
+    },
+    {
+      "id": "1584192802407981158",
+      "ts": "2026-12-20T12:56:36.973Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "i just wanted to add \"relatively recent\" to \"any linux distro will work\"",
+      "segments": [
+        {
+          "type": "text",
+          "text": "i just wanted to add \"relatively recent\" to \"any linux distro will work\""
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192802407981158"
+    },
+    {
+      "id": "1584192808665747559",
+      "ts": "2026-12-20T12:56:38.465Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "anyway",
+      "segments": [
+        {
+          "type": "text",
+          "text": "anyway"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192808665747559"
+    },
+    {
+      "id": "1584192867474083871",
+      "ts": "2026-12-20T12:56:52.486Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "now that wisdom from on high is GONE FOREVER! cuz i aint typing it again",
+      "segments": [
+        {
+          "type": "text",
+          "text": "now that wisdom from on high is GONE FOREVER! cuz i aint typing it again  😏"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584192867474083871"
+    },
+    {
+      "id": "1584193040120160299",
+      "ts": "2026-12-20T12:57:33.648Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "use vm for trying distrbutions, it really doesnt matter all that much",
+      "segments": [
+        {
+          "type": "text",
+          "text": "use vm for trying distrbutions, it really doesnt matter all that much"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584193040120160299"
+    },
+    {
+      "id": "1584193066909302795",
+      "ts": "2026-12-20T12:57:40.035Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "was long and short of it",
+      "segments": [
+        {
+          "type": "text",
+          "text": "was long and short of it"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584193066909302795"
+    },
+    {
+      "id": "1584193098710519851",
+      "ts": "2026-12-20T12:57:47.617Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "just maybe not NixOS or debian",
+      "segments": [
+        {
+          "type": "text",
+          "text": "just maybe not NixOS or debian"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584193098710519851"
+    },
+    {
+      "id": "1584193115324158136",
+      "ts": "2026-12-20T12:57:51.578Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "for a new person",
+      "segments": [
+        {
+          "type": "text",
+          "text": "for a new person"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584193115324158136"
+    },
+    {
+      "id": "1584193313584717918",
+      "ts": "2026-12-20T12:58:38.847Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "i have no doubt you can probably make debian play games just fine, but it would probably take a bit more work than the usual suspects",
+      "segments": [
+        {
+          "type": "text",
+          "text": "i have no doubt you can probably make debian play games just fine, but it would probably take a bit more work than the usual suspects"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584193313584717918"
+    },
+    {
+      "id": "1584193354663596053",
+      "ts": "2026-12-20T12:58:48.641Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "and i have no idea wtf NixOS is on about, but it's non-standard",
+      "segments": [
+        {
+          "type": "text",
+          "text": "and i have no idea wtf NixOS is on about, but it's non-standard"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584193354663596053"
+    },
+    {
+      "id": "1584194002499145820",
+      "ts": "2026-12-20T13:01:23.097Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'm not familiar with NixOS either, I wanted to test it, but haven't gotten around to it yet.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'm not familiar with NixOS either, I wanted to test it, but haven't gotten around to it yet."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584194002499145820"
+    },
+    {
+      "id": "1584194007347765416",
+      "ts": "2026-12-20T13:01:24.253Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Completely agreed. A lot of the bleeding-edge distros have people very excited to share their experience but depending on your ability (and will) to troubleshoot, something a bit more bulletproof might be better.\n\nMint can be underwhelming, but it's a very safe bet for a first timer. But probably a lot of people could handle something a bit big higher level.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Completely agreed. A lot of the bleeding-edge distros have people very excited to share their experience but depending on your ability (and will) to troubleshoot, something a bit more bulletproof might be better.\n\nMint can be underwhelming, but it's a very safe bet for a first timer. But probably a lot of people could handle something a bit big higher level."
+        }
+      ],
+      "links": [],
+      "replyTo": "1584179781325561977",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584194007347765416"
+    },
+    {
+      "id": "1584194328463417385",
+      "ts": "2026-12-20T13:02:40.813Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "linux is linux",
+      "segments": [
+        {
+          "type": "text",
+          "text": "linux is linux"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584194328463417385"
+    },
+    {
+      "id": "1584194483032170516",
+      "ts": "2026-12-20T13:03:17.665Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Linux is https://kernel.org/  (edited)\nSunday, December 20, 2026 at 8:05 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Linux is https://kernel.org/  😛  (edited)Sunday, December 20, 2026 at 8:05 AM"
+        }
+      ],
+      "links": [
+        "https://kernel.org/"
+      ],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584194483032170516"
+    },
+    {
+      "id": "1584194550195298405",
+      "ts": "2026-12-20T13:03:33.678Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "One thing i would say is to buy a halfway decent usb stick to use as a bootloader. \n\nIn Europe they only cost 5-15eur for a distro-sized one but the difference in speed/latency when you're doing a test run is nuts (basically don't use the old usb you got free at a work event). (edited)\nSunday, December 20, 2026 at 8:03 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One thing i would say is to buy a halfway decent usb stick to use as a bootloader. \n\nIn Europe they only cost 5-15eur for a distro-sized one but the difference in speed/latency when you're doing a test run is nuts (basically don't use the old usb you got free at a work event). (edited)Sunday, December 20, 2026 at 8:03 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584194550195298405"
+    },
+    {
+      "id": "1584194821164109965",
+      "ts": "2026-12-20T13:04:38.282Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "With Ventoy, he just needs to put the ISO files on it and can then go ahead with the installation ^^",
+      "segments": [
+        {
+          "type": "text",
+          "text": "With Ventoy, he just needs to put the ISO files on it and can then go ahead with the installation ^^"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584194821164109965"
+    },
+    {
+      "id": "1584195419842547935",
+      "ts": "2026-12-20T13:07:01.018Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Yeah but you can also just play around with the distro for 10 mins after booting from it. \n\nIt's the kind of thing a \"good with computers but intimidated by console\" person can handle.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Yeah but you can also just play around with the distro for 10 mins after booting from it. \n\nIt's the kind of thing a \"good with computers but intimidated by console\" person can handle."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584195419842547935"
+    },
+    {
+      "id": "1584195607822864509",
+      "ts": "2026-12-20T13:07:45.836Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Some of us know just enough to get ourselves into trouble, but not out of it.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Some of us know just enough to get ourselves into trouble, but not out of it."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584195607822864509"
+    },
+    {
+      "id": "1584196305138487297",
+      "ts": "2026-12-20T13:10:32.089Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Problems are wonderful, and solving them is even more so",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Problems are wonderful, and solving them is even more so  🙂"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584196305138487297"
+    },
+    {
+      "id": "1584198824388337766",
+      "ts": "2026-12-20T13:20:32.725Z",
+      "author": "big_jim",
+      "authorKey": "f2a00f542fdd02bc",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Well, sure. I just have to keep reminding myself that every time i cry, Tim Apple wins.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Well, sure. I just have to keep reminding myself that every time i cry, Tim Apple wins."
+        }
+      ],
+      "links": [],
+      "replyTo": "1584196305138487297",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584198824388337766"
+    },
+    {
+      "id": "1584231637288226821",
+      "ts": "2026-12-20T15:30:55.930Z",
+      "author": "limbo.lu",
+      "authorKey": "efa3e561e4613618",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "just note that ventoy is known to screw some ISO files when flashing, and you may want to have another application to flash (e.g woe-usb) if thats the case",
+      "segments": [
+        {
+          "type": "text",
+          "text": "just note that ventoy is known to screw some ISO files when flashing, and you may want to have another application to flash (e.g woe-usb) if thats the case"
+        }
+      ],
+      "links": [],
+      "replyTo": "1584194821164109965",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584231637288226821"
+    },
+    {
+      "id": "1584533838154178561",
+      "ts": "2026-12-21T11:31:46.231Z",
+      "author": "Olisterno",
+      "authorKey": "2f31056f069a1888",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Wayland, but actually it works fine with proton exp.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Wayland, but actually it works fine with proton exp."
+        }
+      ],
+      "links": [],
+      "replyTo": "1584162257074520154",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584533838154178561"
+    },
+    {
+      "id": "1584535882646556693",
+      "ts": "2026-12-21T11:39:53.676Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Basically a cult that is built on very niche distro that solves very specific issues that most people don't care about, source NixOS user here",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Basically a cult that is built on very niche distro that solves very specific issues that most people don't care about, source NixOS user here"
+        }
+      ],
+      "links": [],
+      "replyTo": "1584193354663596053",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584535882646556693"
+    },
+    {
+      "id": "1584536393407922278",
+      "ts": "2026-12-21T11:41:55.451Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I guess there is general perc of being able to roll back to old generation if update/app install broke something. But unless you care about declarative nature of your OS just use Time Machine or get good at unfucking your OS as it's less pain then NixOS itself (edited)\nMonday, December 21, 2026 at 6:44 AM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I guess there is general perc of being able to roll back to old generation if update/app install broke something. But unless you care about declarative nature of your OS just use Time Machine or get good at unfucking your OS as it's less pain then NixOS itself (edited)Monday, December 21, 2026 at 6:44 AM"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584536393407922278"
+    },
+    {
+      "id": "1584605125870223593",
+      "ts": "2026-12-21T16:15:02.547Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "For e.g. governments nixos is the new standard (in the EU). Nixos is great for what it is. But I wouldn't use it for personal usage",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For e.g. governments nixos is the new standard (in the EU). Nixos is great for what it is. But I wouldn't use it for personal usage"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584605125870223593"
+    },
+    {
+      "id": "1584606347893407815",
+      "ts": "2026-12-21T16:19:53.900Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "yeah, i mean, i knew it was built around the idea of declarative configuration... im sure that has some utility somewhere, but i have no idea why people run it on their home PCs.  i guess just \"that sounds cool\", which, ya know, that's why i first installed linux decades ago   but yeah, prolly not the thing for a newbie wanting to browse the web and play vidya games",
+      "segments": [
+        {
+          "type": "text",
+          "text": "yeah, i mean, i knew it was built around the idea of declarative configuration... im sure that has some utility somewhere, but i have no idea why people run it on their home PCs.  i guess just \"that sounds cool\", which, ya know, that's why i first installed linux decades ago  🙂   but yeah, prolly not the thing for a newbie wanting to browse the web and play vidya games"
+        }
+      ],
+      "links": [],
+      "replyTo": "1584535882646556693",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584606347893407815"
+    },
+    {
+      "id": "1584606653800652892",
+      "ts": "2026-12-21T16:21:06.834Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "huh, interesting",
+      "segments": [
+        {
+          "type": "text",
+          "text": "huh, interesting"
+        }
+      ],
+      "links": [],
+      "replyTo": "1584605125870223593",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584606653800652892"
+    },
+    {
+      "id": "1584607266898976955",
+      "ts": "2026-12-21T16:23:33.008Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "then again, i dont even think immutable distros are appropriate for desktop... i tell newbies not to use them, for a few reasons, not the least being that when you use linux, you run into problems you need to solve that teach you skills that serve well in all different kinds of tasks.  when you learn how to get around immutable distro to do normal crap on your computer, you've learned one skill: how to get around immutable distro to do normal crap on your computer",
+      "segments": [
+        {
+          "type": "text",
+          "text": "then again, i dont even think immutable distros are appropriate for desktop... i tell newbies not to use them, for a few reasons, not the least being that when you use linux, you run into problems you need to solve that teach you skills that serve well in all different kinds of tasks.  when you learn how to get around immutable distro to do normal crap on your computer, you've learned one skill: how to get around immutable distro to do normal crap on your computer"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584607266898976955"
+    },
+    {
+      "id": "1584607296867008513",
+      "ts": "2026-12-21T16:23:40.153Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "which is useful nowhere else",
+      "segments": [
+        {
+          "type": "text",
+          "text": "which is useful nowhere else"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584607296867008513"
+    },
+    {
+      "id": "1584607377246789787",
+      "ts": "2026-12-21T16:23:59.317Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "because hey, you dont need to learn linux, we made it easy not to mess up your computer, see!",
+      "segments": [
+        {
+          "type": "text",
+          "text": "because hey, you dont need to learn linux, we made it easy not to mess up your computer, see!"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584607377246789787"
+    },
+    {
+      "id": "1584608800978116830",
+      "ts": "2026-12-21T16:29:38.761Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Nixos is not immutable afaik...also immutable distros are good if you know the way.  but I get what you want to say yes",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Nixos is not immutable afaik...also immutable distros are good if you know the way.  :01_GZW_Kekw:  but I get what you want to say yes"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584608800978116830"
+    },
+    {
+      "id": "1584609290155458561",
+      "ts": "2026-12-21T16:31:35.390Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "yeah.  well if you look at who sponsors bazzite... it was started by some guy who wanted a distro for handhelds (things like steamdeck, but not steamdeck.)  but then a larger organization called \"universal blue\" hired him on",
+      "segments": [
+        {
+          "type": "text",
+          "text": "yeah.  well if you look at who sponsors bazzite... it was started by some guy who wanted a distro for handhelds (things like steamdeck, but not steamdeck.)  but then a larger organization called \"universal blue\" hired him on"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609290155458561"
+    },
+    {
+      "id": "1584609377447321747",
+      "ts": "2026-12-21T16:31:56.202Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "and if you look at what THEY are interested in, it is not \"gaming\"... it is turning everyone's computer into a fucking chromebook",
+      "segments": [
+        {
+          "type": "text",
+          "text": "and if you look at what THEY are interested in, it is not \"gaming\"... it is turning everyone's computer into a fucking chromebook"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609377447321747"
+    },
+    {
+      "id": "1584609439753961666",
+      "ts": "2026-12-21T16:32:11.057Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "client server model for the 21st century",
+      "segments": [
+        {
+          "type": "text",
+          "text": "client server model for the 21st century"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609439753961666"
+    },
+    {
+      "id": "1584609470296621211",
+      "ts": "2026-12-21T16:32:18.339Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "your PC is just a terminal",
+      "segments": [
+        {
+          "type": "text",
+          "text": "your PC is just a terminal"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609470296621211"
+    },
+    {
+      "id": "1584609696092782735",
+      "ts": "2026-12-21T16:33:12.173Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "so what they've done is use \"hey, its a gaming distro!\" (i.e. they preinstall steam and Proton for you, it saves you a massive 4 minutes and 12 seconds) to develop and test the immutable stuff... \"it's for gaming!\" is the bait, but not the actual point",
+      "segments": [
+        {
+          "type": "text",
+          "text": "so what they've done is use \"hey, its a gaming distro!\" (i.e. they preinstall steam and Proton for you, it saves you a massive 4 minutes and 12 seconds) to develop and test the immutable stuff... \"it's for gaming!\" is the bait, but not the actual point"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609696092782735"
+    },
+    {
+      "id": "1584609790972264543",
+      "ts": "2026-12-21T16:33:34.794Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Let us discuss in Linux chat to not spam here in support",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Let us discuss in Linux chat to not spam here in support  :01_GZW_LEL:"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609790972264543"
+    },
+    {
+      "id": "1584609921025179699",
+      "ts": "2026-12-21T16:34:05.801Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "and its in nobody's best interest to be running immutable operating system on their desktop.  unless maybe they're a grandma who just wants to browse the web and read email, who is likely to mess stuff up.  and if you want to learn and run linux, you're not grandma",
+      "segments": [
+        {
+          "type": "text",
+          "text": "and its in nobody's best interest to be running immutable operating system on their desktop.  unless maybe they're a grandma who just wants to browse the web and read email, who is likely to mess stuff up.  and if you want to learn and run linux, you're not grandma"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584609921025179699"
+    },
+    {
+      "id": "1584610054504448021",
+      "ts": "2026-12-21T16:34:37.625Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "this isnt official suport channel, it's a user group",
+      "segments": [
+        {
+          "type": "text",
+          "text": "this isnt official suport channel, it's a user group"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584610054504448021"
+    },
+    {
+      "id": "1584610120296435713",
+      "ts": "2026-12-21T16:34:53.311Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "ohh wait you're right",
+      "segments": [
+        {
+          "type": "text",
+          "text": "ohh wait you're right"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584610120296435713"
+    },
+    {
+      "id": "1584610139481051259",
+      "ts": "2026-12-21T16:34:57.885Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "wait",
+      "segments": [
+        {
+          "type": "text",
+          "text": "wait"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584610139481051259"
+    },
+    {
+      "id": "1584610219147919482",
+      "ts": "2026-12-21T16:35:16.879Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "huh... they had this \"Community - Linux support\" thread locked when they oipened ⁠🐧︱linux-chat",
+      "segments": [
+        {
+          "type": "text",
+          "text": "huh... they had this \"Community - Linux support\" thread locked when they oipened ⁠🐧︱linux-chat"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584610219147919482"
+    },
+    {
+      "id": "1584610246876340377",
+      "ts": "2026-12-21T16:35:23.490Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "i guess they opened it back up",
+      "segments": [
+        {
+          "type": "text",
+          "text": "i guess they opened it back up"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584610246876340377"
+    },
+    {
+      "id": "1584610256582086667",
+      "ts": "2026-12-21T16:35:25.804Z",
+      "author": "Merc Fredis",
+      "authorKey": "f3e12438209c082f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "who knows",
+      "segments": [
+        {
+          "type": "text",
+          "text": "who knows"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584610256582086667"
+    },
+    {
+      "id": "1584625604869759121",
+      "ts": "2026-12-21T17:36:25.121Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "NixOS is immutable distro",
+      "segments": [
+        {
+          "type": "text",
+          "text": "NixOS is immutable distro"
+        }
+      ],
+      "links": [],
+      "replyTo": "1584608800978116830",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584625604869759121"
+    },
+    {
+      "id": "1584627306419195966",
+      "ts": "2026-12-21T17:43:10.802Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Fair. But not \"that\" immutable we are talking about like bazzite or fedora atomic",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Fair. But not \"that\" immutable we are talking about like bazzite or fedora atomic"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584627306419195966"
+    },
+    {
+      "id": "1584627530252427549",
+      "ts": "2026-12-21T17:44:04.168Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "But that's all reading knowledge. I never used nixos",
+      "segments": [
+        {
+          "type": "text",
+          "text": "But that's all reading knowledge. I never used nixos  :01_GZW_Kekw:   :01_GZW_Kekw:"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584627530252427549"
+    },
+    {
+      "id": "1584630816166772817",
+      "ts": "2026-12-21T17:57:07.591Z",
+      "author": "lemm1",
+      "authorKey": "72f34cb62bc8fd53",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "For me it comes down to two things. The first one is being able to manage everything from a single Git repo. My main PC, home lab, MacBook Air on both Linux and macOS partitions, and every random Docker and VM that is persistent. On all levels like systems, configs, and even shared secrets. Knowing that my laptop that I barely use is two commands away from being up to date and ready to go in terms of configs, for example, is too much of a convenience for me (no more missing apps or some random plugin/keybind that I installed on my main PC but never on other machines). And the second thing is that I'm like super unlucky with Linux compatibility on my hardware; a good chunk of my configs are workarounds and fixes, but basically every major release of something there is a chance that it's fixed, and those workarounds now do more harm than good, so knowing at a glance my system state to quickly undo them for a quick test is also highly valuable for me. And there is a rollback to the previous system state in case of an update (very unlikely) or me (more likely xD) breaking the system.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For me it comes down to two things. The first one is being able to manage everything from a single Git repo. My main PC, home lab, MacBook Air on both Linux and macOS partitions, and every random Docker and VM that is persistent. On all levels like systems, configs, and even shared secrets. Knowing that my laptop that I barely use is two commands away from being up to date and ready to go in terms of configs, for example, is too much of a convenience for me (no more missing apps or some random plugin/keybind that I installed on my main PC but never on other machines). And the second thing is that I'm like super unlucky with Linux compatibility on my hardware; a good chunk of my configs are workarounds and fixes, but basically every major release of something there is a chance that it's fixed, and those workarounds now do more harm than good, so knowing at a glance my system state to quickly undo them for a quick test is also highly valuable for me. And there is a rollback to the previous system state in case of an update (very unlikely) or me (more likely xD) breaking the system."
+        }
+      ],
+      "links": [],
+      "replyTo": "1584606347893407815",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584630816166772817"
     }
   ]
 }
