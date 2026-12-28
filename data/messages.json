@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-27T01:06:21.481Z",
-  "messageCount": 1200,
+  "scrapedAt": "2026-12-28T16:25:59.295Z",
+  "messageCount": 1220,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -1837,11 +1837,11 @@
       "kind": "human",
       "isStarter": false,
       "isOp": false,
-      "content": "Alright nerds\n,\nHere you go,  pretty simple to use, but you have options to drill in/target a specific version of your prefix if you wish.\n\nFor most users, this will be as simple as opening a terminal where you save the files and typing 'python ./gzw_voip_fix-autodetect.py'\n\nIt will report if it was successful or not. \n\nIf you run into issues, just delete the prefix and re-install it.   I've tested it with quite a few at this point, and documented several in technical.md that I know it will work with.\n\nIf you're using a distro that puts proton in a write protected system area.  Follow the steps provided by @k3LLerInstInkt  in this post. \n\n⁠💾︱community-support-05⁠Community - Linux Support\n\n&\n\n⁠💾︱community-support-05⁠Community - Linux Support\n\nIf this works for you, just reporting your success for me would go a long way.\n\nThanks for the feedback, I think it's safe to say it's working for everyone who has used it so far.\n\nhttps://github.com/Golden-Icon/GZW-0.5-VOIP-FIX/ (edited)\nMonday, November 2, 2026 at 2:25 PM",
+      "content": "Alright nerds\n,\nthere is a fix in proton for this now.   Please utilize proton 11.0-3 or newer, or Proton-Experimental.  \n,\nHere you go,  pretty simple to use, but you have options to drill in/target a specific version of your prefix if you wish.\n\nFor most users, this will be as simple as opening a terminal where you save the files and typing 'python ./gzw_voip_fix-autodetect.py'\n\nIt will report if it was successful or not. \n\nIf you run into issues, just delete the prefix and re-install it.   I've tested it with quite a few at this point, and documented several in technical.md that I know it will work with.\n\nIf you're using a distro that puts proton in a write protected system area.  Follow the steps provided by @k3LLerInstInkt  in this post. \n\n⁠💾︱community-support-05⁠Community - Linux Support\n\n&\n\n⁠💾︱community-support-05⁠Community - Linux Support\n\nIf this works for you, just reporting your success for me would go a long way.\n\nThanks for the feedback, I think it's safe to say it's working for everyone who has used it so far.\n\nhttps://github.com/Golden-Icon/GZW-0.5-VOIP-FIX/ (edited)\nMonday, December 28, 2026 at 9:05 AM",
       "segments": [
         {
           "type": "text",
-          "text": "Alright nerds,\nHere you go,  pretty simple to use, but you have options to drill in/target a specific version of your prefix if you wish.\n\nFor most users, this will be as simple as opening a terminal where you save the files and typing 'python ./gzw_voip_fix-autodetect.py'\n\nIt will report if it was successful or not. \n\nIf you run into issues, just delete the prefix and re-install it.   I've tested it with quite a few at this point, and documented several in technical.md that I know it will work with.\n\nIf you're using a distro that puts proton in a write protected system area.  Follow the steps provided by @k3LLerInstInkt  in this post. \n\n⁠💾︱community-support-05⁠Community - Linux Support\n\n&\n\n⁠💾︱community-support-05⁠Community - Linux Support\n\nIf this works for you, just reporting your success for me would go a long way.\n\nThanks for the feedback, I think it's safe to say it's working for everyone who has used it so far.\n\nhttps://github.com/Golden-Icon/GZW-0.5-VOIP-FIX/ (edited)Monday, November 2, 2026 at 2:25 PM"
+          "text": "Alright nerds,\nthere is a fix in proton for this now.   Please utilize proton 11.0-3 or newer, or Proton-Experimental.  ,\nHere you go,  pretty simple to use, but you have options to drill in/target a specific version of your prefix if you wish.\n\nFor most users, this will be as simple as opening a terminal where you save the files and typing 'python ./gzw_voip_fix-autodetect.py'\n\nIt will report if it was successful or not. \n\nIf you run into issues, just delete the prefix and re-install it.   I've tested it with quite a few at this point, and documented several in technical.md that I know it will work with.\n\nIf you're using a distro that puts proton in a write protected system area.  Follow the steps provided by @k3LLerInstInkt  in this post. \n\n⁠💾︱community-support-05⁠Community - Linux Support\n\n&\n\n⁠💾︱community-support-05⁠Community - Linux Support\n\nIf this works for you, just reporting your success for me would go a long way.\n\nThanks for the feedback, I think it's safe to say it's working for everyone who has used it so far.\n\nhttps://github.com/Golden-Icon/GZW-0.5-VOIP-FIX/ (edited)Monday, December 28, 2026 at 9:05 AM"
         }
       ],
       "links": [
@@ -1851,8 +1851,8 @@
       "attachments": [],
       "embeds": [
         {
-          "title": "GitHub - Golden-Icon/GZW-0.5-VOIP-FIX: Restore Gray Zone Warfare 0....",
-          "description": "Restore Gray Zone Warfare 0.5 in-game VOIP under Wine/Proton by patching ws2_32.dll - Golden-Icon/GZW-0.5-VOIP-FIX",
+          "title": "GitHub - Golden-Icon/-LEGACY-GZW-0.5-VOIP-FIX: Restore Gray Zone Wa...",
+          "description": "Restore Gray Zone Warfare 0.5 in-game VOIP under Wine/Proton by patching ws2_32.dll - Golden-Icon/-LEGACY-GZW-0.5-VOIP-FIX",
           "url": "https://github.com/Golden-Icon/GZW-0.5-VOIP-FIX/"
         }
       ],
@@ -26497,7 +26497,7 @@
     {
       "id": "1583581259571929109",
       "ts": "2026-12-18T20:26:33.799Z",
-      "author": "AngryGoat.        Cheese enjoyer",
+      "author": "Fluffyest of Goots",
       "authorKey": "6fb2d15e858418f8",
       "kind": "human",
       "isStarter": false,
@@ -27944,6 +27944,471 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1584630816166772817"
+    },
+    {
+      "id": "1586893380380655616",
+      "ts": "2026-12-27T23:47:44.936Z",
+      "author": "Lady.Cutie (She/Her)",
+      "authorKey": "15ce5f611c19a4f4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "is anyone else having issues with Voice Chat? I cant hear anyone, and I dont even get the VC popup when I push my PTT button. I have confirmed (many times) that it is enabled in settings\nI am using Void Linux KDE Plasma",
+      "segments": [
+        {
+          "type": "text",
+          "text": "is anyone else having issues with Voice Chat? I cant hear anyone, and I dont even get the VC popup when I push my PTT button. I have confirmed (many times) that it is enabled in settings\nI am using Void Linux KDE Plasma"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1586893380380655616"
+    },
+    {
+      "id": "1586910427303121060",
+      "ts": "2026-12-28T00:55:29.239Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "pipewire?   install qpwgraph and see if your mic is being routed to the launcher  +game. (edited)\nSunday, December 27, 2026 at 7:57 PM",
+      "segments": [
+        {
+          "type": "text",
+          "text": "pipewire?   install qpwgraph and see if your mic is being routed to the launcher  +game. (edited)Sunday, December 27, 2026 at 7:57 PM"
+        }
+      ],
+      "links": [],
+      "replyTo": "1586893380380655616",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": true,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1586910427303121060"
+    },
+    {
+      "id": "1586910971358871653",
+      "ts": "2026-12-28T00:57:38.952Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "most likely, you need to update the version of proton that you're using.   With that said.. when it's goes a while without servers being restarted, odin tends to stop stop working..  I find jumping severs until you find one with a working odin might be necessary.\n\nBEFORE someone recommends it,  you do not need to run my patch that is pinned in this channel.   The game and more recent protons are all working together perfectly.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "most likely, you need to update the version of proton that you're using.   With that said.. when it's goes a while without servers being restarted, odin tends to stop stop working..  I find jumping severs until you find one with a working odin might be necessary.\n\nBEFORE someone recommends it,  you do not need to run my patch that is pinned in this channel.   The game and more recent protons are all working together perfectly."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1586910971358871653"
+    },
+    {
+      "id": "1586995031342850169",
+      "ts": "2026-12-28T06:31:40.414Z",
+      "author": "Lady.Cutie (She/Her)",
+      "authorKey": "15ce5f611c19a4f4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "all versions of input are connected to the mic and all outputs to my headphones.\n\nI was on proton 9 but just moved to 11 but it no VC\n\nI dont even get the icons that someone is speaking or that I have pressed the PTT button. its almost as if Voice Chat does not exist in my version of the game",
+      "segments": [
+        {
+          "type": "text",
+          "text": "all versions of input are connected to the mic and all outputs to my headphones.\n\nI was on proton 9 but just moved to 11 but it no VC\n\nI dont even get the icons that someone is speaking or that I have pressed the PTT button. its almost as if Voice Chat does not exist in my version of the game"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [
+        {
+          "name": "image.png",
+          "type": "image"
+        }
+      ],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1586995031342850169"
+    },
+    {
+      "id": "1586995232883613781",
+      "ts": "2026-12-28T06:32:28.465Z",
+      "author": "Lady.Cutie (She/Her)",
+      "authorKey": "15ce5f611c19a4f4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "it has also been a continuing issue across this more resent partial reset (maybe longer but I cannot specifically remember)",
+      "segments": [
+        {
+          "type": "text",
+          "text": "it has also been a continuing issue across this more resent partial reset (maybe longer but I cannot specifically remember)"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1586995232883613781"
+    },
+    {
+      "id": "1587079068849938504",
+      "ts": "2026-12-28T12:05:36.517Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "There was an issue in. 4, that's where my patch came in.  It has since been addressed. Which version of proton 11 are you using? I would recommend 11-7 at minimum.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "There was an issue in. 4, that's where my patch came in.  It has since been addressed. Which version of proton 11 are you using? I would recommend 11-7 at minimum."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587079068849938504"
+    },
+    {
+      "id": "1587079486732767355",
+      "ts": "2026-12-28T12:07:16.148Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I can make a cringeson character to test with you, I just need to know if it's PVE or PVP",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I can make a cringeson character to test with you, I just need to know if it's PVE or PVP"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587079486732767355"
+    },
+    {
+      "id": "1587100239003918421",
+      "ts": "2026-12-28T13:29:43.875Z",
+      "author": "Wifiik_CZ",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Can you try proton experimental?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Can you try proton experimental?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1586893380380655616",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587100239003918421"
+    },
+    {
+      "id": "1587106659803725895",
+      "ts": "2026-12-28T13:55:14.713Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Since you're here, you wanna unpin that?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Since you're here, you wanna unpin that?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587100239003918421",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587106659803725895"
+    },
+    {
+      "id": "1587107494776410133",
+      "ts": "2026-12-28T13:58:33.786Z",
+      "author": "Wifiik_CZ",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "That fix? \nIf you don't want it there, i can unpin it.\nOtherwise, I'd leave it. It'll take a while for the fix to roll out everywhere.\nIf you like, you can edit the message and add this information about experimental.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "That fix? \nIf you don't want it there, i can unpin it.\nOtherwise, I'd leave it. It'll take a while for the fix to roll out everywhere.\nIf you like, you can edit the message and add this information about experimental."
+        }
+      ],
+      "links": [],
+      "replyTo": "1587106659803725895",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587107494776410133"
+    },
+    {
+      "id": "1587107571590889615",
+      "ts": "2026-12-28T13:58:52.100Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "okay,  I'll do that.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "okay,  I'll do that."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587107571590889615"
+    },
+    {
+      "id": "1587108118880591874",
+      "ts": "2026-12-28T14:01:02.584Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "I'll add it to the repo as well, not that anyone reads it.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I'll add it to the repo as well, not that anyone reads it."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587108118880591874"
+    },
+    {
+      "id": "1587109106781790371",
+      "ts": "2026-12-28T14:04:58.118Z",
+      "author": "Wifiik_CZ",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Um yeah, but thank.  \n\nBut are you sure with that proton 11-7?\nLast stable is 11.0-3 without fix.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Um yeah, but thank.  😄  \n\nBut are you sure with that proton 11-7?\nLast stable is 11.0-3 without fix."
+        }
+      ],
+      "links": [],
+      "replyTo": "1587108118880591874",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587109106781790371"
+    },
+    {
+      "id": "1587109362076360818",
+      "ts": "2026-12-28T14:05:58.985Z",
+      "author": "Wifiik_CZ",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "and ge 11-7 is old one",
+      "segments": [
+        {
+          "type": "text",
+          "text": "and ge 11-7 is old one  😄"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587109362076360818"
+    },
+    {
+      "id": "1587109688640798784",
+      "ts": "2026-12-28T14:07:16.844Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "ge 11-17 is what I've been using..  Should have verified instead of trying to remember.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "ge 11-17 is what I've been using..  Should have verified instead of trying to remember."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587109688640798784"
+    },
+    {
+      "id": "1587109765836841112",
+      "ts": "2026-12-28T14:07:35.249Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "for the sake of making it easy for most users, I updated to 11.0-3.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "for the sake of making it easy for most users, I updated to 11.0-3."
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587109765836841112"
+    },
+    {
+      "id": "1587109915359584407",
+      "ts": "2026-12-28T14:08:10.898Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Trying to do support stuff here, and for gta* stuff at the same time seems to be causing me issues. XD",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Trying to do support stuff here, and for gta* stuff at the same time seems to be causing me issues. XD"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587109915359584407"
+    },
+    {
+      "id": "1587110027020337254",
+      "ts": "2026-12-28T14:08:37.520Z",
+      "author": "Wifiik_CZ",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "all good, thank you.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "all good, thank you.  :hmmlove:"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587110027020337254"
+    },
+    {
+      "id": "1587113542082105428",
+      "ts": "2026-12-28T14:22:35.576Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "did anyone know with VKD3D_CONFIG=skip_application_workarounds %command% you get AMD Framegen running?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "did anyone know with VKD3D_CONFIG=skip_application_workarounds %command% you get AMD Framegen running?  :01_GZW_Pichachoo:"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587113542082105428"
+    },
+    {
+      "id": "1587113598784643196",
+      "ts": "2026-12-28T14:22:49.095Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "i discovered that like yesterday xD",
+      "segments": [
+        {
+          "type": "text",
+          "text": "i discovered that like yesterday xD"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587113598784643196"
     }
   ]
 }
