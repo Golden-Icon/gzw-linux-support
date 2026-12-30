@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-28T16:25:59.295Z",
-  "messageCount": 1220,
+  "scrapedAt": "2026-12-30T10:45:55.998Z",
+  "messageCount": 1227,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -1895,8 +1895,8 @@
     {
       "id": "1563221930654306406",
       "ts": "2026-10-23T16:05:51.527Z",
-      "author": "blufor",
-      "authorKey": "c552a9d19454cd33",
+      "author": "[MFG] bluMEAT",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -1918,8 +1918,8 @@
     {
       "id": "1563222304060612650",
       "ts": "2026-10-23T16:07:20.554Z",
-      "author": "blufor",
-      "authorKey": "c552a9d19454cd33",
+      "author": "[MFG] bluMEAT",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24315,7 +24315,7 @@
       "id": "1579226233441353739",
       "ts": "2026-12-06T20:01:14.657Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "96d017e4ee368053",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24338,7 +24338,7 @@
       "id": "1579226406947258544",
       "ts": "2026-12-06T20:01:56.024Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "96d017e4ee368053",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24361,7 +24361,7 @@
       "id": "1579227868095848531",
       "ts": "2026-12-06T20:07:44.389Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "96d017e4ee368053",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24384,7 +24384,7 @@
       "id": "1579227892209156117",
       "ts": "2026-12-06T20:07:50.138Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "96d017e4ee368053",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24457,7 +24457,7 @@
       "id": "1579232956923388011",
       "ts": "2026-12-06T20:27:57.660Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24508,7 +24508,7 @@
       "id": "1579234341689753741",
       "ts": "2026-12-06T20:33:27.814Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24531,7 +24531,7 @@
       "id": "1579237253031399590",
       "ts": "2026-12-06T20:45:01.932Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24577,7 +24577,7 @@
       "id": "1579237525179072659",
       "ts": "2026-12-06T20:46:06.817Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24600,7 +24600,7 @@
       "id": "1579243923191111691",
       "ts": "2026-12-06T21:11:32.222Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24623,7 +24623,7 @@
       "id": "1579246091465916538",
       "ts": "2026-12-06T21:20:09.179Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -24838,7 +24838,7 @@
       "id": "1579604008988053525",
       "ts": "2026-12-07T21:02:23.366Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "678b4bf9116fcbcb",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -25579,7 +25579,7 @@
       "id": "1581007450428018760",
       "ts": "2026-12-11T17:59:09.880Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -25602,7 +25602,7 @@
       "id": "1581008205595672789",
       "ts": "2026-12-11T18:02:09.926Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -25763,7 +25763,7 @@
       "id": "1582968541362135104",
       "ts": "2026-12-17T03:51:50.394Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "f2a00f542fdd02bc",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -25786,7 +25786,7 @@
       "id": "1583056780412588154",
       "ts": "2026-12-17T09:42:28.223Z",
       "author": "nebulouspotato",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "f2a00f542fdd02bc",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -25947,7 +25947,7 @@
       "id": "1583332213125029961",
       "ts": "2026-12-18T03:56:56.499Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "618af2738f9b3486",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -26154,7 +26154,7 @@
       "id": "1583522857391099905",
       "ts": "2026-12-18T16:34:29.634Z",
       "author": "Indy409 𒅌",
-      "authorKey": "ec0d1767340ab8e1",
+      "authorKey": "4032fcc7bdbe645f",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -28409,6 +28409,167 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587113598784643196"
+    },
+    {
+      "id": "1587213882974543972",
+      "ts": "2026-12-28T21:01:18.709Z",
+      "author": "Lady.Cutie (She/Her)",
+      "authorKey": "15ce5f611c19a4f4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "This worked!",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This worked!"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587100239003918421",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587213882974543972"
+    },
+    {
+      "id": "1587214109856891002",
+      "ts": "2026-12-28T21:02:12.802Z",
+      "author": "Lady.Cutie (She/Her)",
+      "authorKey": "15ce5f611c19a4f4",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "11.0-3 and 111-7 did not work but switching to experimental (which would crash the game last time I tried it a month or two ago) fixed it!",
+      "segments": [
+        {
+          "type": "text",
+          "text": "11.0-3 and 111-7 did not work but switching to experimental (which would crash the game last time I tried it a month or two ago) fixed it!"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587214109856891002"
+    },
+    {
+      "id": "1587223240592588861",
+      "ts": "2026-12-28T21:38:29.739Z",
+      "author": "k3LLerInstInkt",
+      "authorKey": "c097f7a37a9d9cbe",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Try a test with ProtonGE11-18 too",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Try a test with ProtonGE11-18 too"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587214109856891002",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587223240592588861"
+    },
+    {
+      "id": "1587229871635964055",
+      "ts": "2026-12-28T22:04:50.703Z",
+      "author": "Wifiik_CZ",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Nice. \nI know this is 100% on experimental, coz its a fix for GZW before holidays, not sure about others yeah.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Nice. \nI know this is 100% on experimental, coz its a fix for GZW before holidays, not sure about others yeah."
+        }
+      ],
+      "links": [],
+      "replyTo": "1587213882974543972",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587229871635964055"
+    },
+    {
+      "id": "1587655926062522500",
+      "ts": "2026-12-30T02:17:49.994Z",
+      "author": "#Fix510cReticle",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "THIS WORKS",
+      "segments": [
+        {
+          "type": "text",
+          "text": "THIS WORKS"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587113542082105428",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587655926062522500"
+    },
+    {
+      "id": "1587655954558750873",
+      "ts": "2026-12-30T02:17:56.788Z",
+      "author": "#Fix510cReticle",
+      "authorKey": "3f3233c1aad001ab",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "ur the goat",
+      "segments": [
+        {
+          "type": "text",
+          "text": "ur the goat"
+        }
+      ],
+      "links": [],
+      "replyTo": null,
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587655954558750873"
+    },
+    {
+      "id": "1587724512579952694",
+      "ts": "2026-12-30T06:50:22.294Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "No the random on protondb is the goat",
+      "segments": [
+        {
+          "type": "text",
+          "text": "No the random on protondb is the goat  :01_GZW_Kekw:"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587655954558750873",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587724512579952694"
     }
   ]
 }
