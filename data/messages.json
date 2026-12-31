@@ -6,8 +6,8 @@
     "forumChannelId": "1561777693001777263",
     "url": "https://discord.com/channels/1166365362158313522/1562744057388728382"
   },
-  "scrapedAt": "2026-12-30T10:45:55.998Z",
-  "messageCount": 1227,
+  "scrapedAt": "2026-12-31T10:11:40.568Z",
+  "messageCount": 1230,
   "messages": [
     {
       "id": "1562744057388728382",
@@ -1918,8 +1918,8 @@
     {
       "id": "1563222304060612650",
       "ts": "2026-10-23T16:07:20.554Z",
-      "author": "[MFG] bluMEAT",
-      "authorKey": "4032fcc7bdbe645f",
+      "author": "blufor",
+      "authorKey": "c552a9d19454cd33",
       "kind": "human",
       "isStarter": false,
       "isOp": false,
@@ -16653,7 +16653,7 @@
     {
       "id": "1567267342818214003",
       "ts": "2026-11-03T20:00:52.947Z",
-      "author": "Hakathor",
+      "author": "MEAThor",
       "authorKey": "26cc49214293ef08",
       "kind": "human",
       "isStarter": false,
@@ -26497,7 +26497,7 @@
     {
       "id": "1583581259571929109",
       "ts": "2026-12-18T20:26:33.799Z",
-      "author": "Fluffyest of Goots",
+      "author": "AngryGoat.        Cheese enjoyer",
       "authorKey": "6fb2d15e858418f8",
       "kind": "human",
       "isStarter": false,
@@ -28570,6 +28570,75 @@
       "mentions": [],
       "edited": false,
       "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587724512579952694"
+    },
+    {
+      "id": "1587786592888561677",
+      "ts": "2026-12-30T10:57:03.393Z",
+      "author": "pepper",
+      "authorKey": "de9bc3c558a676e7",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "maybe we can pin this?",
+      "segments": [
+        {
+          "type": "text",
+          "text": "maybe we can pin this?"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587113542082105428",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587786592888561677"
+    },
+    {
+      "id": "1587834255172440065",
+      "ts": "2026-12-30T14:06:26.967Z",
+      "author": "./GoldenIcon.sh",
+      "authorKey": "4032fcc7bdbe645f",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "maybe.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "maybe.    😛"
+        }
+      ],
+      "links": [],
+      "replyTo": "1587786592888561677",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1587834255172440065"
+    },
+    {
+      "id": "1588116352713891984",
+      "ts": "2026-12-31T08:47:24.262Z",
+      "author": "DELTA",
+      "authorKey": "3f681bf6c70ef7af",
+      "kind": "human",
+      "isStarter": false,
+      "isOp": false,
+      "content": "Yeah i posted it here a few times in the last months but as i say in my posts this variable deactivates all protonfixes and may broke the game for others where the protonfixes are needed.\n\nSo it is only a workaround for who needs FrameGen to play the Game. For others I recommend to wait for Linux Kernel and MESA Driver fixes for the scheduling what seems to be the origin of the Problem.",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Yeah i posted it here a few times in the last months but as i say in my posts this variable deactivates all protonfixes and may broke the game for others where the protonfixes are needed.\n\nSo it is only a workaround for who needs FrameGen to play the Game. For others I recommend to wait for Linux Kernel and MESA Driver fixes for the scheduling what seems to be the origin of the Problem."
+        }
+      ],
+      "links": [],
+      "replyTo": "1587113542082105428",
+      "attachments": [],
+      "embeds": [],
+      "mentions": [],
+      "edited": false,
+      "url": "https://discord.com/channels/1166365362158313522/1562744057388728382/1588116352713891984"
     }
   ]
 }
